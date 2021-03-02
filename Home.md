@@ -22,6 +22,7 @@ ROV Triton is currently under development. The competition for which it was desi
 ## X11: _ROV Remora_
 **2018-2019, Captain Alex Ruffino**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X11_Remora/ROV%20X11_0002.png)
+_ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, ROS, and pneumatics resulted in a plethora of integration issues that reduced available testing time. The ambitious Delta Power Tube was overly complex and demanded onerously tight electrical-mechanical integration for little benefit. Ultimately, X11 was operable for about 30 seconds during competition due to electrical issues and flooding of the Logic Tube.
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcZzK2kk3MKMOl61Z4CNOkAogHeBois9aexsMylX4aW39e#/home))
 - Enclosures:  Delta Power Tube  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
