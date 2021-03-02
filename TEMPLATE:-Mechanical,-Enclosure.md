@@ -1,6 +1,6 @@
 IMAGE OF ENCLOSURE, potentially including its place on the relevant ROV
 
-|  |  Mission Tool Summary |
+|  |  Enclosure Summary |
 | ------------- | ------------- |
 | Vehicle  | {XN, ROV XXXX, with link} |
 | Seal Type | {Face seal, o-ring; Face seal, gasket; Gland seal}  |
