@@ -31,6 +31,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ### Electrical
 - SID
 - Boards: Backplane | ESC Boards | Power Distribution | Power Conversion
+### Software
 
 ***
 
@@ -47,12 +48,18 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ## X9: _ROV Cephalopod_
 **2016-2017, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/X9_0007_Render.JPG)
+### Mechanical (GrabCAD)
+### Electrical (Git)
+### Software (Git)
 
 ***
 
 ## X8: _ROV Maelstrom_
 **2015-2016, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X8_Maelstrom/ROV%20X8_Photo_IEEEHistoryPage.png)
+### Mechanical (GrabCAD)
+### Electrical (Git)
+### Software (Git)
 
 ***
 
