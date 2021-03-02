@@ -1,4 +1,4 @@
-See [this example](https://github.com/purduerov/ROV-Wiki/wiki/X9-Primary-Manipulator-(Quad-Pincer-G1)) for reference.
+See [this example](https://github.com/purduerov/ROV-Wiki/wiki/X9-Primary-Manipulator-(Quad-Pincer-G1)) for reference when filling out this template.
 
 IMAGE OF TOOL, potentially including its place on the relevant ROV
 
