@@ -40,6 +40,9 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X10_Cetacean/ROV%20X10_0002.png)
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gc0HcrTKt1gCRNjakZk4qhkxe-_ER9m1wtk3yFVoHfGVfE#/home))
+- Enclosures:  Integrated Electronics Tube  |  USB Hub | Secondary Camera Enclosures
+- Tools:  Primary Manipulator (PM) | OBS Leveler | Lift Bag
+- Frame | Foam
 ### Electrical
 ### Software ([Git](https://github.com/purduerov/XX-Core))
 
@@ -49,6 +52,9 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 **2016-2017, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/X9_0007_Render.JPG)
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcuIsBWVt9vg5YxH3noz9DNilyxPhiA7Uu-iJNhiGYd8Lg#/home))
+- Enclosures:  Power Box  | Electronics Tube |  Main Camera Tube | Secondary Camera Box
+- Tools:  Primary Manipulator (PM) | Valve Turner | Fountain Tool | Power Connector Tool | Container Inspection Tool | Buoy | Sediment Collector | Payload Skid | Frame Positioning Tool
+- Frame | Foam
 ### Electrical (Git)
 ### Software ([Git](https://github.com/purduerov/X9-Core))
 
