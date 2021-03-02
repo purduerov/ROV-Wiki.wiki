@@ -91,5 +91,5 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ***
 
 ## X0: _ROV Sugrak_
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X0_Sugrak/ROV%20X0_Photo_IEEEHistoryPage.png)
 **2008, Captain Seth Baklor**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X0_Sugrak/ROV%20X0_Photo_IEEEHistoryPage.png)
