@@ -9,9 +9,13 @@ The PM was designed to be reliable, easy to operate, and multipurpose in the int
 ## Development and Testing Notes
 Tyler had the idea for the quad pincer rather early in the season, and had the first prototype working before the rules were even released. That allowed for a lot of iteration, with 5 total end effector designs being printed and tested as we honed in on what the PM would be used for. In response to our pool testing, the vertical "teeth" on the upper end effectors were added to help turn the "locking mechanism" as part of the Entertainment task.
 
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/Tools/X9_PM_Prototype.jpg)
+
 We also gave up on trying to use it to manipulate the 3/8" rebar, in part because the features for it were prohibitively hard to line up, and in part because we didn't have a camera view adequate to place the rebar where it needed to go (**the manipulator itself blocked the view**, inspiring the use of secondary cameras on X10 and X12 to give an additional side view of future PMs).
 
 While the quad pincer went on to be a mainstay of ROV tool design, this first implementation had a **fundamental flaw: the lead screw** (acme rod). Lead screws should never be used without limit switches; this tool used no such sensors. As such, at the extremes of travel, the motor tightened the screw. Since brushless motors don't have stellar stall torque, this meant that the PM was constantly jamming itslef in the open or closed position. It was still usable _enough_, but this design should never be repeated. Unfortunately, since we were still hesitant to try pneumatics (it hadn't been done since _ROV Model N_ (X5)), we tried a lead screw-driven manipulator again on X10.
+
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/Tools/A.%20Manipulator_Fixed_0013_Annotated.png)
 
 Also, the Plasti-Dip didn't work very well.
 
