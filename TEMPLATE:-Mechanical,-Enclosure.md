@@ -13,7 +13,7 @@ IMAGE OF ENCLOSURE, potentially including its place on the relevant ROV
 ## Description of the Enclosure
 A ~paragraph describing the enclosure's construction and functionality
 
-## Development and Testing Notes
+## Development, Manufacturing, and Testing Notes
 Photos of mock-ups, rationale for changes. List any known issues that someone revisiting the idea should be aware of, and potential solutions.
 
 ## Contributors
