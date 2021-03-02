@@ -1,4 +1,4 @@
-IMAGE OF TOOL, and its place on the relevant ROV
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/Tools/X9_PM_Render.jpg | width=300)
 
 ## Description of Task
 A ~2 sentence description of the task for which the tool was designed, including an image of the prop it was intended to manipulate
