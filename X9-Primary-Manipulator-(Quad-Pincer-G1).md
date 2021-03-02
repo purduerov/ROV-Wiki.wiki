@@ -2,11 +2,14 @@
 
 This was the first generation quad pincer manipulator. See FIXME for the full lineage.
 
-| From Vehicle  | X9, ROV Cephalopod |
+|  Tool Summary |  |
 | ------------- | ------------- |
+| Vehicle  | X9, ROV Cephalopod |
 | Power  | M200 brushless motor, lead screw  |
 | Contributors | Tyler Stagge |
-| Success?  | Partial |
+| Predecessors | None |
+| Successors | X10 PM, X11 PM, X12 AM/PM |
+| Success?  | Yes, but with flaws |
 
 ## Description of Task
 The PM was designed to complete a wide range of the tasks in the 2016-2017 competition, manipulating mostly **PVC pipe and couplings** in the nominal 1" to 1 1/2" size range. It was also _hoped _that it would be suitable to grab 3/8" rebar.
@@ -30,10 +33,6 @@ While the quad pincer went on to be a mainstay of ROV tool design, this first im
 <img src="https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/Tools/A.%20Manipulator_Fixed_0013_Annotated.png" width="800">
 
 The Plasti-Dip didn't work very well.
-
-
-## Contributors
-Tyler Stagge
 
 ## Side Notes
 - A judge in our technical presentation called the quick-release mechanism "dank".
