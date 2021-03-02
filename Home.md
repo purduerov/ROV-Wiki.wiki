@@ -8,7 +8,7 @@ ROV Triton remains under development, since the competition for which it was des
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
 - Enclosures:  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
 - Tools:  Primary Manipulator (PM)  |  Auxiliary Manipulator (AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Top Scraper
-- Frame
+- Frame | Foam
 ### Electrical ([X12 Git](https://github.com/purduerov/X12-Super) | [X13 Git](https://github.com/purduerov/X13-Super))
 - SID
 - "X12" Stack: Backplane | QuadESCs | Bricks Boards | Power Distribution | Power Conversion | Pi Shield | Camera Boards
@@ -27,7 +27,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcZzK2kk3MKMOl61Z4CNOkAogHeBois9aexsMylX4aW39e#/home))
 - Enclosures:  Delta Power Tube  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
 - Tools:  Primary Manipulator (PM) | Marker Tool | Grouter
-- Frame
+- Frame | Foam
 ### Electrical
 - SID
 - Boards: Backplane | ESC Boards | Power Distribution | Power Conversion
