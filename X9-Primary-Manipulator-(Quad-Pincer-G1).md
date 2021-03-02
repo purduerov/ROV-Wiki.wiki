@@ -1,5 +1,12 @@
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/Tools/X9_PM_Render.jpg)
+
 This was the first generation quad pincer manipulator. See FIXME for the full lineage.
+
+| From Vehicle  | X9, ROV Cephalopod |
+| ------------- | ------------- |
+| Power  | M200 brushless motor, lead screw  |
+| Contributors | Tyler Stagge |
+| Success?  | Partial |
 
 ## Description of Task
 The PM was designed to complete a wide range of the tasks in the 2016-2017 competition, manipulating mostly **PVC pipe and couplings** in the nominal 1" to 1 1/2" size range. It was also _hoped _that it would be suitable to grab 3/8" rebar.
