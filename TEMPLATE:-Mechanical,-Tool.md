@@ -1,4 +1,4 @@
-<Image of Tool>
+IMAGE OF TOOL, and its place on the relevant ROV
 
 ## Description of Task
 A ~2 sentence description of the task for which the tool was designed, including an image of the prop it was intended to manipulate
