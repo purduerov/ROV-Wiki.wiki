@@ -4,7 +4,7 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12/ROV%20X12_0005.png)
 **2019-2021, Captain Grant Geyer**
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
-- Enclosures:  [Power Box](X12-Power-Box)  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
+- Enclosures:  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
 - Tools:  Primary Manipulator (PM)  |  Auxiliary Manipulator (AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Top Scraper
 - Frame
 ### Electrical ([X12 Git](https://github.com/purduerov/X12-Super) | [X13 Git](https://github.com/purduerov/X13-Super))
