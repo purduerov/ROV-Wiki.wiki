@@ -11,7 +11,8 @@ IMAGE OF ENCLOSURE, potentially including its place on the relevant ROV
 | Success?  | {Complete failure; Mostly a failure; Yes, but with flaws; Yes} |
 
 ## Description of the Enclosure
-A ~paragraph describing the enclosure's construction and functionality
+A ~paragraph describing the enclosure's construction and functionality.
+Include a list of all PCBs enclosed, with links to their pages.
 
 ## Development, Manufacturing, and Testing Notes
 Photos of mock-ups, rationale for changes. List any known issues that someone revisiting the idea should be aware of, and potential solutions.
