@@ -48,7 +48,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ## X9: _ROV Cephalopod_
 **2016-2017, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/X9_0007_Render.JPG)
-### Mechanical (GrabCAD)
+### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcuIsBWVt9vg5YxH3noz9DNilyxPhiA7Uu-iJNhiGYd8Lg#/home))
 ### Electrical (Git)
 ### Software ([Git](https://github.com/purduerov/X9-Core))
 
@@ -57,7 +57,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ## X8: _ROV Maelstrom_
 **2015-2016, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X8_Maelstrom/ROV%20X8_Photo_IEEEHistoryPage.png)
-### Mechanical (GrabCAD)
+### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcjMzx4A8ShrTaEfS_ad5RHbbixXllSVRoyOPTAtkUb-J6#/home))
 ### Electrical (Git)
 ### Software (Git)
 
