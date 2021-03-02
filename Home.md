@@ -62,6 +62,12 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ## X9: _ROV Cephalopod_
 **2016-2017, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/X9_0007_Render.JPG)
+[Tech Report](https://drive.google.com/file/d/0B7b8J6sbp7ReZjlJVXdBc0dWQUU/view) |
+[Poster](https://drive.google.com/file/d/0B7b8J6sbp7ReZ0VnalJiMmJ2bEk/view) |
+[Spec Sheet](https://drive.google.com/file/d/0B7b8J6sbp7ReSkxCQ21xa051REk/view) | 
+[Qualifying Video](https://www.youtube.com/watch?v=n5yur2sxvFY&feature=youtu.be) | 
+[Season Pictures](https://drive.google.com/drive/folders/0B7b8J6sbp7ReSDQ5ZkdZcnBMSUU)
+
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcuIsBWVt9vg5YxH3noz9DNilyxPhiA7Uu-iJNhiGYd8Lg#/home))
 - Enclosures:  Power Box  | Electronics Tube |  Main Camera Tube | Secondary Camera Box
 - Tools:  [Manipulator](https://github.com/purduerov/ROV-Wiki/wiki/X9-Manipulator-(Quad-Pincer-G1)) | Valve Turner | Fountain Tool | Power Connector Tool | Container Inspection Tool | Buoy | Sediment Collector | Payload Skid | Frame Positioning Tool
@@ -74,6 +80,8 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ## X8: _ROV Maelstrom_
 **2015-2016, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X8_Maelstrom/ROV%20X8_Photo_IEEEHistoryPage.png)
+Tech Report | Poster | Spec Sheet | Qualifying Video | Season Pictures
+
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcjMzx4A8ShrTaEfS_ad5RHbbixXllSVRoyOPTAtkUb-J6#/home))
 ### Electrical (Git)
 ### Software (Git)
