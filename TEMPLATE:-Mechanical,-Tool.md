@@ -2,9 +2,9 @@ IMAGE OF TOOL, and its place on the relevant ROV
 
 |  Tool Summary |  |
 | ------------- | ------------- |
-| Vehicle  | XN, ROV XXXX |
+| Vehicle  | {XN, ROV XXXX, with link} |
 | Power  | {Brushless motor, pneumatics, unpowered}  |
-| Contributors | Names |
+| Contributors | {Names} |
 | Predecessors | {Previous tools that directly inspired it} |
 | Successors | {Subsequent tools that developed upon the design} |
 | Success?  | {Complete failure; Mostly a failure; Yes, but with flaws; Yes} |
