@@ -20,7 +20,7 @@ Include a list of all PCBs enclosed, with links to their pages.
 Photos of mock-ups, rationale for changes. List any known issues that someone revisiting the idea should be aware of, and potential solutions.
 
 ## Contributors
-Who all worked on the it? Include this section if the table cell at the top is insufficient.
+Tyler Stagge (design, manufacturing, PCB outlines)
 
 ## Links
 To GrabCAD, YouTube, etc. (if relevant)
@@ -29,4 +29,4 @@ To GrabCAD, YouTube, etc. (if relevant)
 - Any fun side details
 
 ## Keywords
-Search keywords.
+enclosures, power, tube, scaffold, samtec, 5-axis
