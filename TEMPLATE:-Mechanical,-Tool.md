@@ -1,6 +1,6 @@
 IMAGE OF TOOL, potentially including its place on the relevant ROV
 
-|  Tool Summary |  |
+|  Mission Tool Summary |   |
 | ------------- | ------------- |
 | Vehicle  | {XN, ROV XXXX, with link} |
 | Power  | {Brushless motor, pneumatics, unpowered}  |
