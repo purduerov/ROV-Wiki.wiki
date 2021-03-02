@@ -22,7 +22,7 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 **2018-2019, Captain Alex Ruffino**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X11_Remora/ROV%20X11_0002.png)
 
-### Mechanical
+### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcZzK2kk3MKMOl61Z4CNOkAogHeBois9aexsMylX4aW39e#/home))
 - Enclosures:  Delta Power Tube  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
 - Tools:  Primary Manipulator (PM) | Marker Tool | Grouter
 - Frame
@@ -35,6 +35,10 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ## X10: _ROV Cetacean_
 **2017-2018, Captain Alex Ruffino**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X10_Cetacean/ROV%20X10_0002.png)
+
+### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gc0HcrTKt1gCRNjakZk4qhkxe-_ER9m1wtk3yFVoHfGVfE#/home))
+### Electrical
+### Software
 
 ***
 
