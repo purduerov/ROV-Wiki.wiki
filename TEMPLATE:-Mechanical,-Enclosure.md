@@ -3,8 +3,8 @@ IMAGE OF ENCLOSURE, potentially including its place on the relevant ROV
 |  |  Enclosure Summary |
 | ------------- | ------------- |
 | Vehicle  | {XN, ROV XXXX, with link} |
-| Seal Type | {Face seal, o-ring; Face seal, gasket; Gland seal}  |
 | Houses | {Power, Logic, Solenoids, Power and Logic} |
+| Seal Type | {Face seal, o-ring; Face seal, gasket; Gland seal}  |
 | Contributors | {Names} |
 | Predecessors | {Previous tools that directly inspired it} |
 | Successors | {Subsequent tools that developed upon the design} |
