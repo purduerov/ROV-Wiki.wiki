@@ -1,7 +1,7 @@
 Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **ROV family lineage**, with links to most all relevant pages.
 
 ## X12: _ROV Triton_
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12/ROV%20X12_0005.png)
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/ROV%20X12_0005.png)
 **2019-2021, Captain Grant Geyer**
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
 - Enclosures:  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
@@ -18,7 +18,7 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ***
 
 ## X11: _ROV Remora_
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X11/ROV%20X11_0002.png)
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X11_Remora/ROV%20X11_0002.png)
 **2018-2019, Captain Alex Ruffino**
 ### Mechanical
 - Enclosures:  Delta Power Tube  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
@@ -31,56 +31,65 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ***
 
 ## X10: _ROV Cetacean_
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X10/ROV%20X10_0002.png)
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X10_Cetacean/ROV%20X10_0002.png)
 **2017-2018, Captain Alex Ruffino**
 
 ***
 
 ## X9: _ROV Cephalopod_
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9/X9_0007_Render.JPG)
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/X9_0007_Render.JPG)
 **2016-2017, Captain Kyle Rakos**
 
 ***
 
 ## X8: _ROV Maelstrom_
 **2015-2016, Captain Kyle Rakos**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X8_Maelstrom/ROV%20X8_Photo_IEEEHistoryPage.png)
 
 ***
 
 ## X7: _ROV Cerulean_
 **2014-2015, Captain Kyle Rakos**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X7_Cerulean/ROV%20X7_Photo_IEEEHistoryPage.png)
 
 ***
 
 ## X6: _ROV Incompetence_
 **2013-2014, Captain Michael Hiyashi**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X6_Incompetence/ROV%20X6_Photo_IEEEHistoryPage.png)
 
 ***
 
 ## X5: _ROV Model N_
 **2012-2013, Captain Michael Hiyashi**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X5_ModelN/ROV%20X5_Photo_IEEEHistoryPage.png)
 
 ***
 
 ## X4: _ROV PotaTOS_
 **2011-2012, Captain Seth Baklor**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X4_PotaTOS/ROV%20X4_Photo_IEEEHistoryPage.png)
 
 ***
 
 ## X3: _ROV Hybris_
 **2010-2011, Captain Seth Baklor**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X3_Hybris/ROV%20X3_IEEEHistoryPage.png)
 
 ***
 
 ## X2: _ROV Competence_
 **2009-2010, Captain Seth Baklor**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X2_Competence/ROV%20X2_Photo_IEEEHistoryPage.png)
 
 ***
 
 ## X1: _ROV Osprey_
 **2008-2009, Captain Seth Baklor**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X1_Osprey/ROV%20X1_Photo_IEEEHistoryPage.png)
 
 ***
 
 ## X0: _ROV Sugrak_
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X0_Sugrak/ROV%20X0_Photo_IEEEHistoryPage.png)
 **2008, Captain Seth Baklor**
