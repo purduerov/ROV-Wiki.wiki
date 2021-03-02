@@ -37,6 +37,7 @@ The Plasti-Dip didn't work very well.
 ## Side Notes
 - A judge in our technical presentation called the quick-release mechanism "dank".
 - After competition, the manipulator was practically destroyed when Sam Deghuee left X9 in his car for a week in the summer. All the 3D printed parts warped to all hell.
+- The manipulator was also very effective on beer bottles.
 
 ## Keywords
 manipulator, pm, acme rod, lead screw, m200, quick release, end effector, claw, quad pincer, plasti-dip
