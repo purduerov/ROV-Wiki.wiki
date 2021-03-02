@@ -19,13 +19,14 @@ While the quad pincer went on to be a mainstay of ROV tool design, this first im
 
 The Plasti-Dip didn't work very well.
 
-After competition, the manipulator was practically destroyed when Sam Deghuee left X9 in his car for a week in the summer. All the 3D printed parts warped to all hell.
+
 
 ## Contributors
 Tyler Stagge
 
 ## Side Notes
-A judge in our technical presentation called the quick-release mechanism "dank".
+- A judge in our technical presentation called the quick-release mechanism "dank".
+- After competition, the manipulator was practically destroyed when Sam Deghuee left X9 in his car for a week in the summer. All the 3D printed parts warped to all hell.
 
 ## Links
 To GrabCAD, YouTube, etc.
