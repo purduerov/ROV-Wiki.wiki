@@ -1,8 +1,9 @@
 Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **ROV family lineage**, with links to most all relevant pages.
 
 ## X12: _ROV Triton_
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/ROV%20X12_0005.png)
 **2019-2021, Captain Grant Geyer**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/ROV%20X12_0005.png)
+
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
 - Enclosures:  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
 - Tools:  Primary Manipulator (PM)  |  Auxiliary Manipulator (AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Top Scraper
@@ -18,8 +19,9 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ***
 
 ## X11: _ROV Remora_
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X11_Remora/ROV%20X11_0002.png)
 **2018-2019, Captain Alex Ruffino**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X11_Remora/ROV%20X11_0002.png)
+
 ### Mechanical
 - Enclosures:  Delta Power Tube  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
 - Tools:  Primary Manipulator (PM) | Marker Tool | Grouter
@@ -31,14 +33,14 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ***
 
 ## X10: _ROV Cetacean_
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X10_Cetacean/ROV%20X10_0002.png)
 **2017-2018, Captain Alex Ruffino**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X10_Cetacean/ROV%20X10_0002.png)
 
 ***
 
 ## X9: _ROV Cephalopod_
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/X9_0007_Render.JPG)
 **2016-2017, Captain Kyle Rakos**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/X9_0007_Render.JPG)
 
 ***
 
