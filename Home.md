@@ -80,7 +80,11 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ## X8: _ROV Maelstrom_
 **2015-2016, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X8_Maelstrom/ROV%20X8_Photo_IEEEHistoryPage.png)
-Tech Report | Poster | Spec Sheet | Qualifying Video | Season Pictures
+[Tech Report](https://drive.google.com/file/d/0B7b8J6sbp7ReN2FlcVI0NWJ0Ymc/view) |
+[Poster](https://drive.google.com/file/d/0B7b8J6sbp7ReYlNSNnVpOVh1Um8/edit) |
+[Spec Sheet](https://drive.google.com/file/d/0B7b8J6sbp7ReN1BOdjlBcVNxa0U/view) |
+[Qualifying Video](https://www.youtube.com/watch?v=TiiTarcIZzM&feature=youtu.be) |
+[Season Pictures](https://drive.google.com/drive/folders/0B7b8J6sbp7RedG9FUm5PWlpuU0k)
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcjMzx4A8ShrTaEfS_ad5RHbbixXllSVRoyOPTAtkUb-J6#/home))
 ### Electrical (Git)
