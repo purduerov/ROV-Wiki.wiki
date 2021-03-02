@@ -1,7 +1,7 @@
 Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **ROV family lineage**, with links to most all relevant pages.
 
 ## X12: _ROV Triton_
-![](https://github.com/tstagge/Project-Oracle-Test/blob/main/ROV%20X12_0005.png)
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12/ROV%20X12_0005.png)
 **2019-2021, Captain Grant Geyer**
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
 - Enclosures:  [Power Box](X12-Power-Box)  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
@@ -18,7 +18,7 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ***
 
 ## X11: _ROV Remora_
-![](https://github.com/tstagge/Project-Oracle-Test/blob/main/Media%20Gallery/ROV%20X11_0002.png)
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X11/ROV%20X11_0002.png)
 **2018-2019, Captain Alex Ruffino**
 ### Mechanical
 - Enclosures:  Delta Power Tube  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
@@ -31,13 +31,13 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ***
 
 ## X10: _ROV Cetacean_
-![](https://github.com/tstagge/Project-Oracle-Test/blob/main/Media%20Gallery/ROV%20X10_0002.png)
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X10/ROV%20X10_0002.png)
 **2017-2018, Captain Alex Ruffino**
 
 ***
 
 ## X9: _ROV Cephalopod_
-![](https://github.com/tstagge/Project-Oracle-Test/blob/main/Media%20Gallery/X9_0007_Render.JPG)
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9/X9_0007_Render.JPG)
 **2016-2017, Captain Kyle Rakos**
 
 ***
