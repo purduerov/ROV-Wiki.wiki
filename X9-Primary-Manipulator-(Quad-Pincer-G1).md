@@ -1,10 +1,15 @@
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/Tools/X9_PM_Render.jpg)
+This was the first generation quad pincer manipulator. See FIXME for the full lineage.
 
 ## Description of Task
 The PM was designed to complete a wide range of the tasks in the 2016-2017 competition, manipulating mostly **PVC pipe and couplings** in the nominal 1" to 1 1/2" size range. It was also _hoped _that it would be suitable to grab 3/8" rebar.
 
 ## Description of the Tool
-The PM was designed to be reliable, easy to operate, and **multipurpose ** in the interest of reducing the total number of required tools. These requirements result in a design with only one degree of freedom, but thanks to its unique **“quad pincer”** design can manipulate a wide variety of objects and pipes in multiple orientations. The PM is driven by a **Blue Robotics M200** brushless motor using a 1/4" **Acme rod**. Most of its parts are 3D printed in PLA, though the linkages are laser-cut white acrylic and the back plate is aluminum 7075-T6. The pivoting joints use shoulder bolts and nylon washers. The end effectors are replaceable, which allowed rapid refinement over five iterations. They are dipped in a rubberized coating called Plasti Dip® to increase their coefficient of friction. Finally, the Manipulator mounts to the ROV with a custom quick-release aluminum 6061-T6 bracket enabling compact storage and quick setup.
+- The PM was designed to be reliable, easy to operate, and **multipurpose ** in the interest of reducing the total number of required tools. These requirements result in a design with only one degree of freedom, but thanks to its unique **“quad pincer”** design can manipulate a wide variety of objects and pipes in multiple orientations.
+
+- The PM is driven by a **Blue Robotics M200** brushless motor using a 1/4" **Acme rod**. Most of its parts are 3D printed in PLA, though the linkages are laser-cut white acrylic and the back plate is aluminum 7075-T6. The pivoting joints use shoulder bolts and nylon washers. The end effectors are replaceable, which allowed rapid refinement over five iterations. They are dipped in a rubberized coating called Plasti Dip® to increase their coefficient of friction. 
+
+- Finally, the Manipulator mounts to the ROV with a custom quick-release aluminum 6061-T6 bracket enabling compact storage and quick setup.
 
 ## Development and Testing Notes
 Tyler had the idea for the quad pincer rather early in the season, and had the first prototype working before the rules were even released. That allowed for a lot of iteration, with 5 total end effector designs being printed and tested as we honed in on what the PM would be used for. In response to our pool testing, the vertical "teeth" on the upper end effectors were added to help turn the "locking mechanism" as part of the Entertainment task.
