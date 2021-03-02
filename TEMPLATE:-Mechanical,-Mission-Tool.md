@@ -26,5 +26,8 @@ Who all worked on the tool? Include this section if the table cell at the top is
 ## Links
 To GrabCAD, YouTube, etc. (if relevant)
 
+## Side Notes
+- Any fun side details
+
 ## Keywords
 Search keywords.
