@@ -2,7 +2,7 @@
 
 This was the first generation quad pincer manipulator. See FIXME for the full lineage.
 
-|  Tool Summary |  |
+|   | Mission Tool Summary |
 | ------------- | ------------- |
 | Vehicle  | X9, ROV Cephalopod |
 | Power  | M200 brushless motor, lead screw  |
