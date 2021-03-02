@@ -59,7 +59,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/X9_0007_Render.JPG)
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcuIsBWVt9vg5YxH3noz9DNilyxPhiA7Uu-iJNhiGYd8Lg#/home))
 - Enclosures:  Power Box  | Electronics Tube |  Main Camera Tube | Secondary Camera Box
-- Tools:  [Manipulator](https://github.com/purduerov/ROV-Wiki/wiki/X9-Manipulator-(Quad-Pincer-G1))| Valve Turner | Fountain Tool | Power Connector Tool | Container Inspection Tool | Buoy | Sediment Collector | Payload Skid | Frame Positioning Tool
+- Tools:  [Manipulator](https://github.com/purduerov/ROV-Wiki/wiki/X9-Manipulator-(Quad-Pincer-G1)) | Valve Turner | Fountain Tool | Power Connector Tool | Container Inspection Tool | Buoy | Sediment Collector | Payload Skid | Frame Positioning Tool
 - Frame | Foam
 ### Electrical (Git)
 ### Software ([Git](https://github.com/purduerov/X9-Core))
