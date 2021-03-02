@@ -1,19 +1,19 @@
 <Image of Tool>
 
-# Description of Task
+## Description of Task
 A ~2 sentence description of the task for which the tool was designed, including an image of the prop it was intended to manipulate
 
-# Description of the Tool
+## Description of the Tool
 A ~paragraph describing the tool's construction and functionality
 
-# Development and Testing Notes
+## Development and Testing Notes
 Photos of prototypes, rationale for changes. List any known issues that someone revisiting the idea should be aware of, and potential solutions.
 
-# Contributors
+## Contributors
 Who all worked on the tool?
 
-# Links
+## Links
 To GrabCAD, YouTube, etc.
 
-# Keywords
+## Keywords
 Search keywords.
