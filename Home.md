@@ -31,7 +31,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ### Electrical
 - SID
 - Boards: Backplane | ESC Boards | Power Distribution | Power Conversion
-### Software
+### Software ([Git](https://github.com/purduerov/X11-Core))
 
 ***
 
@@ -41,7 +41,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gc0HcrTKt1gCRNjakZk4qhkxe-_ER9m1wtk3yFVoHfGVfE#/home))
 ### Electrical
-### Software
+### Software ([Git](https://github.com/purduerov/XX-Core))
 
 ***
 
@@ -50,7 +50,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/X9_0007_Render.JPG)
 ### Mechanical (GrabCAD)
 ### Electrical (Git)
-### Software (Git)
+### Software ([Git](https://github.com/purduerov/X9-Core))
 
 ***
 
