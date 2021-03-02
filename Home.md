@@ -44,6 +44,11 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ## X10: _ROV Cetacean_
 **2017-2018, Captain Alex Ruffino**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X10_Cetacean/ROV%20X10_0002.png)
+[Tech Report](https://drive.google.com/file/d/1mRLHuegH-IFjD2IL0gEoUkV6qrC0NQOq/view) |
+[Poster](https://drive.google.com/file/d/1yhD2i8VRCmaH9aF6OBZ2QHvjermY6V04/view) |
+[Spec Sheet](https://drive.google.com/file/d/1w0KZPNPATV4hdrJuJQR-4nZfBfe8oz6h/view) |
+[Qualifying Video](https://www.youtube.com/watch?v=BbJfedwz87Q&t=4s&fbclid=IwAR1RTnKREvAuByyvOL5bXZ3pRU5UITqi2aDHx5z4Ye0MOpCqWG2waHu8Y3U) |
+[Season Pictures](https://drive.google.com/drive/folders/19eC-axvuhQY5E2BVIHMtJZG3kDjlYuen)
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gc0HcrTKt1gCRNjakZk4qhkxe-_ER9m1wtk3yFVoHfGVfE#/home))
 - Enclosures:  Integrated Electronics Tube  |  USB Hub | Secondary Camera Enclosures
