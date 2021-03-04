@@ -39,8 +39,5 @@ On the whole, this frame has been excellent in service.
 - Tool access for mounting the solenoid enclosure is rather shite.
 - There was a slight manufacturing fuck-up. A feature in CAD that padded material around the holes for several of the structural stand-offs broke just before DXFs were exported. So as not to blow-out some thin walls, we had to make some custom #6-32 - to - #8-32 standoffs.
 
-## Side Notes
-- Any fun side details
-
 ## Keywords
 frame, aluminum, water-jet, mortise, tenon
