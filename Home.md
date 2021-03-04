@@ -6,8 +6,8 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 _ROV Triton_ remains under development, since the competition for which it was design was delayed a full year due to COVID. Thanks to that additional time for iterative improvement and the design's high performance ceiling, _Triton_ has the potential to be our best ROV since _PotaTOS_.
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
-- _Enclosures:_  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
-- _Tools:_  Primary and Auxiliary Manipulators (PM/AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Surface Scraper | Tape Measure Tool
+- Enclosures:  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
+- Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Surface Scraper | Tape Measure Tool
 - [Frame](https://github.com/purduerov/ROV-Wiki/wiki/X12-Frame) | Foam | Customized Thrusters
 ### Electrical ([X12 Git](https://github.com/purduerov/X12-Super) | [X13 Git](https://github.com/purduerov/X13-Super))
 - SID
