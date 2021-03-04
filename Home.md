@@ -7,7 +7,7 @@ _ROV Triton_ remains under development, since the competition for which it was d
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
 - Enclosures:  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
-- Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Surface Scraper
+- Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Surface Scraper | Tape Measure Tool
 - [Frame](https://github.com/purduerov/ROV-Wiki/wiki/X12-Frame) | Foam | Customized Thrusters
 ### Electrical ([X12 Git](https://github.com/purduerov/X12-Super) | [X13 Git](https://github.com/purduerov/X13-Super))
 - SID
@@ -32,7 +32,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcZzK2kk3MKMOl61Z4CNOkAogHeBois9aexsMylX4aW39e#/home))
 - Enclosures:  [Delta Power Tube](https://github.com/purduerov/ROV-Wiki/wiki/X11-Delta-Power-Tube)  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
-- Tools:  Primary Manipulator (PM) | Marker Tool | Grouter
+- Tools:  Primary Manipulator (PM) | Marker Tool | Grouter | Micro-ROV
 - Frame | Foam | Thruster Mounts
 ### Electrical
 - SID
