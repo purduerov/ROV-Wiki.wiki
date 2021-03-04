@@ -1,6 +1,6 @@
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/Tools/X9_PM_Render.jpg)
 
-This was the first generation quad pincer manipulator. See FIXME for the full lineage.
+This was the first generation quad pincer manipulator. See (FIXME) for the full lineage.
 
 |   | Mission Tool Summary |
 | ------------- | ------------- |
