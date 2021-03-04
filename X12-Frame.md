@@ -24,6 +24,8 @@ _**This page is a work in progress**_
 - Extra holes were included, flanking the bolt pattern for the primary manipulator, in case additional tools were needed. These ended up being used by the Pin "Yeeter" (FIXME) and Bottom Scraper (FIXME).
 - Since the solenoid enclosure was something of an unknown, two bolt patterns were provided: one for the WIP X12 solenoid enclosure (FIXME), and one for the X11 solenoid enclosure (FIXME) just in case.
 
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/Frame/X12%20Frame_Notes1.png)
+
 ## Development, Manufacturing, and Testing Notes
 Like we did for X10 and X11, the work-in-progress frame design was **mocked-up** using laser-cut foam board and straws, all hot-glued together. This was very useful for getting a sense of scale, testing assembly, checking hand access, discussing potential improvements, and discovering flaws. As a direct result, we resolved to make the design "swoopier", and discovered that several cross-drilled holes would require a specialty right-angle drill to make.
 
