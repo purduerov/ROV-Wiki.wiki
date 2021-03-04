@@ -31,7 +31,7 @@ _ROV Triton_ remains under development, since the competition for which it was d
 _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, ROS, and pneumatics resulted in a plethora of integration issues that reduced available testing time. The ambitious Delta Power Tube was overly complex and demanded onerously tight electrical-mechanical integration for little benefit. Ultimately, X11 was operable for about 30 seconds during competition due to electrical issues and flooding of the Logic Tube.
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcZzK2kk3MKMOl61Z4CNOkAogHeBois9aexsMylX4aW39e#/home))
-- Enclosures:  Delta Power Tube  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
+- Enclosures:  [Delta Power Tube](https://github.com/purduerov/ROV-Wiki/wiki/X11-Delta-Power-Tube)  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
 - Tools:  Primary Manipulator (PM) | Marker Tool | Grouter
 - Frame | Foam | Thruster Mounts
 ### Electrical
