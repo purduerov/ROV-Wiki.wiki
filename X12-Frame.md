@@ -20,9 +20,9 @@
 ### Miscellaneous but notable features:
 - The **handle** cutouts were deliberate, and even included holes that were eventually used to mount printed handle 'wraps' integrated into the foam.
 - **3D-printed "shoes"** protect the aluminum feet from damage when inevitably scraped along the bottom of the pool. They also reduce friction and provide design flexibility. Plans for shoes with ball bearings, wheels, and shock-absorbers were toyed with to varying degrees.
-- The angles of the feet were deliberately chosen such that the ROV can be rested stably at an angle (a la X10's octagonal frame and very unlike X11's bizarre near-circular side plates).
-- For once, we incorporated dedicated clipping points for **strain-relief**.
+    - The angles of the feet were deliberately chosen such that the ROV can be rested stably at an angle (a la X10's octagonal frame and very unlike X11's bizarre near-circular side plates).
 - Holes were added to mount the panel jacks for quick-detach pneumatic fittings to make connecting/disconnecting the **tether** more convenient. They were also placed right next to the subconn and ethernet connectors from the tether (in contrast to X11, where the tether plugged in in three disparate locations).
+    - For once, we incorporated dedicated clipping points for **strain-relief**.
 - Extra holes were included, flanking the bolt pattern for the primary manipulator, in case additional tools were needed. These ended up being used by the Pin "Yeeter" (FIXME) and Bottom Scraper (FIXME).
 - Since the solenoid enclosure was something of an unknown, two bolt patterns were provided: one for the WIP X12 solenoid enclosure (FIXME), and one for the X11 solenoid enclosure (FIXME) just in case.
 
