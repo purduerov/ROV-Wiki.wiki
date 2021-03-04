@@ -13,8 +13,7 @@ _**This page is a work in progress**_
 | Success?  | Yes, but it was far too complicated |
 
 ## Description of the Enclosure
-A ~paragraph describing the enclosure's construction and functionality.
-Include a list of all PCBs enclosed, with links to their pages.
+This enclosure is a mixed bag.
 
 ## Development, Manufacturing, and Testing Notes
 Photos of mock-ups, rationale for changes. List any known issues that someone revisiting the idea should be aware of, and potential solutions.
