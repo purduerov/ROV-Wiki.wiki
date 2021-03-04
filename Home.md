@@ -7,7 +7,7 @@ _ROV Triton_ remains under development, since the competition for which it was d
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
 - Enclosures:  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
-- Tools:  Primary Manipulator (PM)  |  Auxiliary Manipulator (AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Top Scraper
+- Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Surface Scraper
 - Frame | Foam
 ### Electrical ([X12 Git](https://github.com/purduerov/X12-Super) | [X13 Git](https://github.com/purduerov/X13-Super))
 - SID
