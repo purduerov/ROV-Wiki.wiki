@@ -18,6 +18,7 @@ At the risk of sounding arrogant, this is probably the best and most well-though
      - Though the foam was not designed until later, the frame was **designed with foam in mind** (i.e. we knew what the max envelope would look like, made sure the geometry would flow nicely, and added holes.
 - The brand new use of **customized thruster ducts** (FIXME), which were designed in parallel with the frame, provided a great deal of freedom in their placement and eliminated the shoddy 3d-printed thruster mounts of X9-X11 (FIXME).
 - Since **camera placement** is absolutely critical to a usable and effective ROV, the secondary cameras were placed in CAD and their views checked against all tools and props (using virtual cameras in Solidworks) well before the frame was due to be manufactured. In fact, the "deep V" on the bottom rear of the frame was specifically to improve visibility of the rear-facing secondary camera.
+     - Checking all tools against props is also what prompted us to mount the AM higher than the PM.
 
 ### Miscellaneous but notable features:
 - The **handle** cutouts were deliberate, and even included holes that were eventually used to mount printed handle 'wraps' integrated into the foam.
@@ -44,6 +45,7 @@ We got quite the bang for our buck on our aluminum sheet stock:
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/Frame/X12%20Frame%20Waterjet%20DXF.png)
 
 ### Known defects/problems:
+- The tether has the potential to interfere with the operation of the AM (FIXME).
 - Tool access for mounting the solenoid enclosure is rather shite.
 - There was a slight manufacturing fuck-up. A feature in CAD that padded material around the holes for several of the structural stand-offs broke just before DXFs were exported. So as not to blow-out some thin walls, we had to make some custom #6-32 - to - #8-32 standoffs.
 
