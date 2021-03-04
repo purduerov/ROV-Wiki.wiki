@@ -9,27 +9,29 @@ Insert Image here
 
 ## Description
 - Taking inspiration from X5 and X7, this frame was a substantial departure from the vertical plate layout of X8 through X11. The horizontal layout of the main plates allows a much more efficient use of space.
-- Like those of X8-X11, the frame is built from water-jet 1/4" thick aluminum 6061 sheet, connected using both standoffs and built-in mortise-and-tenon joints.
+- Like those of X8-X11, the frame is built from water-jet 1/4" thick aluminum 6061 sheet, connected using both standoffs and built-in **mortise-and-tenon joints**.
 - The Power Box, a major source of buoyancy, is on top, though biased to the rear to balance the Logic Tube.
-- The brand new use of customized thruster ducts, which were designed in parallel with the frame, provided a great deal of freedom in their placement and eliminated the shoddy 3d-printed thruster mounts of X9-X11 (FIXME).
-- Though the foam was not designed until later, the frame was designed with foam in mind (i.e. we knew what the max envelope would look like, made sure the geometry would flow nicely, and added holes.
-- Since camera placement is absolutely critical to a usable and effective ROV, the secondary cameras were placed in CAD and their views checked against all tools and props (using virtual cameras in Solidworks) well before the frame was due to be manufactured. In fact, the "deep V" on the bottom rear of the frame was specifically to improve visibility of the rear-facing secondary camera.
+- The brand new use of c**ustomized thruster ducts**, which were designed in parallel with the frame, provided a great deal of freedom in their placement and eliminated the shoddy 3d-printed thruster mounts of X9-X11 (FIXME).
+- Though the foam was not designed until later, the frame was **designed with foam in mind** (i.e. we knew what the max envelope would look like, made sure the geometry would flow nicely, and added holes.
+- Since **camera placement** is absolutely critical to a usable and effective ROV, the secondary cameras were placed in CAD and their views checked against all tools and props (using virtual cameras in Solidworks) well before the frame was due to be manufactured. In fact, the "deep V" on the bottom rear of the frame was specifically to improve visibility of the rear-facing secondary camera.
 
 Miscellaneous but notable features:
-- The handle cutouts were deliberate, and even included holes that were eventually used to mount printed handle 'wraps' integrated into the foam.
+- The **handle **cutouts were deliberate, and even included holes that were eventually used to mount printed handle 'wraps' integrated into the foam.
 - 3D-printed "shoes" protect the aluminum feet from damage when inevitably scraped along the bottom of the pool. They also reduce friction and provide design flexibility. Plans for shoes with ball bearings, wheels, and shock-absorbers were toyed with to varying degrees.
 - The angles of the feet were deliberately chosen such that the ROV can be rested stably at an angle (a la X10's octagonal frame and very unlike X11's bizarre near-circular side plates).
-- For once, we incorporated dedicated clipping points for strain-relief.
-- Holes were added to mount the panel jacks for quick-detach pneumatic fittings to make connecting/disconnecting the tether more convenient. They were also placed right next to the subconn and ethernet connectors from the tether (in contrast to X11, where the tether plugged in in three disparate locations).
+- For once, we incorporated dedicated clipping points for **strain-relief**.
+- Holes were added to mount the panel jacks for quick-detach pneumatic fittings to make connecting/disconnecting the **tether **more convenient. They were also placed right next to the subconn and ethernet connectors from the tether (in contrast to X11, where the tether plugged in in three disparate locations).
 - Extra holes were included, flanking the bolt pattern for the primary manipulator, in case additional tools were needed. These ended up being used by the Pin "Yeeter" (FIXME) and Bottom Scraper (FIXME).
+- Since the solenoid enclosure was something of an unknown, two bolt patterns were provided: one for the WIP X12 solenoid enclosure (FIXME), and one for the X11 solenoid enclosure (FIXME) just in case.
 
 ## Development, Manufacturing, and Testing Notes
-Like we did for X10 and X11, the work-in-progress frame design was mocked-up using laser-cut foam board and straws, all hot-glued together. This was very useful for getting a sense of scale, testing assembly, checking hand access, discussing potential improvements, and discovering flaws. As a direct result, we resolved to make the design "swoopier", and discovered that several cross-drilled holes would require a specialty right-angle drill to make.
+Like we did for X10 and X11, the work-in-progress frame design was **mocked-up** using laser-cut foam board and straws, all hot-glued together. This was very useful for getting a sense of scale, testing assembly, checking hand access, discussing potential improvements, and discovering flaws. As a direct result, we resolved to make the design "swoopier", and discovered that several cross-drilled holes would require a specialty right-angle drill to make.
 
-On the whole, the frame has proved 
+On the whole, this frame has been excellent in service.
 
-## Links
-To GrabCAD, YouTube, etc. (if relevant)
+Known defects/problems:
+- Tool access for mounting the solenoid enclosure is rather shite.
+- There was a slight manufacturing fuck-up. A feature in CAD that padded material around the holes for several of the structural stand-offs broke just before DXFs were exported. So as not to blow-out some thin walls, we had to make some custom #6-32 - to - #8-32 standoffs.
 
 ## Side Notes
 - Any fun side details
