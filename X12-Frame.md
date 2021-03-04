@@ -10,7 +10,7 @@ _**This page remains a work in progress.**_
 | Success?  | Yes |
 
 ## Description
-At the risk of sounding arrogant, this is probably the best and most well-thought out frame we've had in quite a while. It has proved excellent in service.
+At the risk of sounding arrogant, this is probably the best and most well-thought out frame we've had in quite a while. It has proven to be excellent in service.
 - Taking inspiration from X5 and X7, this frame was a substantial departure from the vertical plate layout of X8 through X11. The horizontal layout of the main plates allows a much more efficient use of space.
 - Like those of X8-X11, the frame is built from water-jet 1/4" thick aluminum 6061 sheet, connected using both standoffs and built-in **mortise-and-tenon joints**.
 - X12 is less passively stable than previous vehicles, though that is not necessarily undesirable.
