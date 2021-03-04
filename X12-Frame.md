@@ -15,6 +15,8 @@
 - Though the foam was not designed until later, the frame was **designed with foam in mind** (i.e. we knew what the max envelope would look like, made sure the geometry would flow nicely, and added holes.
 - Since **camera placement** is absolutely critical to a usable and effective ROV, the secondary cameras were placed in CAD and their views checked against all tools and props (using virtual cameras in Solidworks) well before the frame was due to be manufactured. In fact, the "deep V" on the bottom rear of the frame was specifically to improve visibility of the rear-facing secondary camera.
 
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/Frame/X12%20Frame_Notes1.png)
+
 ### Miscellaneous but notable features:
 - The **handle** cutouts were deliberate, and even included holes that were eventually used to mount printed handle 'wraps' integrated into the foam.
 - **3D-printed "shoes"** protect the aluminum feet from damage when inevitably scraped along the bottom of the pool. They also reduce friction and provide design flexibility. Plans for shoes with ball bearings, wheels, and shock-absorbers were toyed with to varying degrees.
@@ -23,8 +25,6 @@
 - Holes were added to mount the panel jacks for quick-detach pneumatic fittings to make connecting/disconnecting the **tether** more convenient. They were also placed right next to the subconn and ethernet connectors from the tether (in contrast to X11, where the tether plugged in in three disparate locations).
 - Extra holes were included, flanking the bolt pattern for the primary manipulator, in case additional tools were needed. These ended up being used by the Pin "Yeeter" (FIXME) and Bottom Scraper (FIXME).
 - Since the solenoid enclosure was something of an unknown, two bolt patterns were provided: one for the WIP X12 solenoid enclosure (FIXME), and one for the X11 solenoid enclosure (FIXME) just in case.
-
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/Frame/X12%20Frame_Notes1.png)
 
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/Frame/X12%20Frame_Notes2.png)
 
