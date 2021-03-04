@@ -8,6 +8,7 @@
 | Success?  | Yes |
 
 ## Description
+At the risk of sounding arrogant, this is probably the best and most well-thought out frame we've had in quite a while. It has proved excellent in service.
 - Taking inspiration from X5 and X7, this frame was a substantial departure from the vertical plate layout of X8 through X11. The horizontal layout of the main plates allows a much more efficient use of space.
 - Like those of X8-X11, the frame is built from water-jet 1/4" thick aluminum 6061 sheet, connected using both standoffs and built-in **mortise-and-tenon joints**.
 - The Power Box, a major source of buoyancy, is on top, though biased to the rear to balance the Logic Tube.
@@ -29,8 +30,6 @@
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/Frame/X12%20Frame_Notes2.png)
 
 ## Development, Manufacturing, and Testing Notes
-On the whole, this frame has been excellent in service.
-
 Like we did for X10 and X11, the work-in-progress frame design was **mocked-up** using laser-cut foam board and straws, all hot-glued together. This was very useful for getting a sense of scale, testing assembly, checking hand access, discussing potential improvements, and discovering flaws. As a direct result, we resolved to make the design "swoopier", and discovered that several cross-drilled holes would require a specialty right-angle drill to make.
 
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/Frame/X12%20Frame%20Mockup.png)
