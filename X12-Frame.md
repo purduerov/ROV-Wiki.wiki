@@ -16,7 +16,7 @@ Insert Image here
 - Since **camera placement** is absolutely critical to a usable and effective ROV, the secondary cameras were placed in CAD and their views checked against all tools and props (using virtual cameras in Solidworks) well before the frame was due to be manufactured. In fact, the "deep V" on the bottom rear of the frame was specifically to improve visibility of the rear-facing secondary camera.
 
 ### Miscellaneous but notable features:
-- The **handle **cutouts were deliberate, and even included holes that were eventually used to mount printed handle 'wraps' integrated into the foam.
+- The **handle** cutouts were deliberate, and even included holes that were eventually used to mount printed handle 'wraps' integrated into the foam.
 - 3D-printed "shoes" protect the aluminum feet from damage when inevitably scraped along the bottom of the pool. They also reduce friction and provide design flexibility. Plans for shoes with ball bearings, wheels, and shock-absorbers were toyed with to varying degrees.
 - The angles of the feet were deliberately chosen such that the ROV can be rested stably at an angle (a la X10's octagonal frame and very unlike X11's bizarre near-circular side plates).
 - For once, we incorporated dedicated clipping points for **strain-relief**.
