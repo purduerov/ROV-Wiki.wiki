@@ -26,6 +26,8 @@ _**This page is a work in progress**_
 
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/Frame/X12%20Frame_Notes1.png)
 
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/Frame/X12%20Frame_Notes2.png)
+
 ## Development, Manufacturing, and Testing Notes
 Like we did for X10 and X11, the work-in-progress frame design was **mocked-up** using laser-cut foam board and straws, all hot-glued together. This was very useful for getting a sense of scale, testing assembly, checking hand access, discussing potential improvements, and discovering flaws. As a direct result, we resolved to make the design "swoopier", and discovered that several cross-drilled holes would require a specialty right-angle drill to make.
 
