@@ -6,6 +6,8 @@ Enclosures
 
 Frames
 
+Other
+
 ## Electrical
 SIDs
 
@@ -15,6 +17,8 @@ PCBs
 ROS
 
 ## Organization
+ROV Team Structure
+
 IEEE
 
 ## Resources
