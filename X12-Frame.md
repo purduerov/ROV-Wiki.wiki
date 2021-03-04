@@ -11,7 +11,7 @@ Insert Image here
 - Taking inspiration from X5 and X7, this frame was a substantial departure from the vertical plate layout of X8 through X11. The horizontal layout of the main plates allows a much more efficient use of space.
 - Like those of X8-X11, the frame is built from water-jet 1/4" thick aluminum 6061 sheet, connected using both standoffs and built-in **mortise-and-tenon joints**.
 - The Power Box, a major source of buoyancy, is on top, though biased to the rear to balance the Logic Tube.
-- The brand new use of c**ustomized thruster ducts**, which were designed in parallel with the frame, provided a great deal of freedom in their placement and eliminated the shoddy 3d-printed thruster mounts of X9-X11 (FIXME).
+- The brand new use of **customized thruster ducts**, which were designed in parallel with the frame, provided a great deal of freedom in their placement and eliminated the shoddy 3d-printed thruster mounts of X9-X11 (FIXME).
 - Though the foam was not designed until later, the frame was **designed with foam in mind** (i.e. we knew what the max envelope would look like, made sure the geometry would flow nicely, and added holes.
 - Since **camera placement** is absolutely critical to a usable and effective ROV, the secondary cameras were placed in CAD and their views checked against all tools and props (using virtual cameras in Solidworks) well before the frame was due to be manufactured. In fact, the "deep V" on the bottom rear of the frame was specifically to improve visibility of the rear-facing secondary camera.
 
