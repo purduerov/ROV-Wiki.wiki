@@ -8,7 +8,7 @@ _ROV Triton_ remains under development, since the competition for which it was d
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
 - Enclosures:  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
 - Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Surface Scraper
-- Frame | Foam
+- Frame | Foam | Customized Thrusters
 ### Electrical ([X12 Git](https://github.com/purduerov/X12-Super) | [X13 Git](https://github.com/purduerov/X13-Super))
 - SID
 - "X12" Stack: Backplane | QuadESCs | Bricks Boards | Power Distribution | Power Conversion | Pi Shield | Camera Boards
@@ -33,7 +33,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcZzK2kk3MKMOl61Z4CNOkAogHeBois9aexsMylX4aW39e#/home))
 - Enclosures:  Delta Power Tube  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
 - Tools:  Primary Manipulator (PM) | Marker Tool | Grouter
-- Frame | Foam
+- Frame | Foam | Thruster Mounts
 ### Electrical
 - SID
 - Boards: Backplane | ESC Boards | Power Distribution | Power Conversion
@@ -53,7 +53,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gc0HcrTKt1gCRNjakZk4qhkxe-_ER9m1wtk3yFVoHfGVfE#/home))
 - Enclosures:  Integrated Electronics Tube  |  USB Hub | Secondary Camera Enclosures
 - Tools:  Primary Manipulator (PM) | OBS Leveler | Lift Bag
-- Frame | Foam
+- Frame | Foam | Thruster Mounts
 ### Electrical
 ### Software ([Git](https://github.com/purduerov/XX-Core))
 
@@ -71,7 +71,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcuIsBWVt9vg5YxH3noz9DNilyxPhiA7Uu-iJNhiGYd8Lg#/home))
 - Enclosures:  Power Box  | Electronics Tube |  Main Camera Tube | Secondary Camera Box
 - Tools:  [Manipulator](https://github.com/purduerov/ROV-Wiki/wiki/X9-Manipulator-(Quad-Pincer-G1)) | Valve Turner | Fountain Tool | Power Connector Tool | Container Inspection Tool | Buoy | Sediment Collector | Payload Skid | Frame Positioning Tool
-- Frame | Foam
+- Frame | Foam | Thruster Mounts
 ### Electrical (Git)
 ### Software ([Git](https://github.com/purduerov/X9-Core))
 
