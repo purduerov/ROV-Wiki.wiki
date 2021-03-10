@@ -41,3 +41,5 @@ The Plasti-Dip didn't work very well.
 
 ## Keywords
 manipulator, pm, acme rod, lead screw, m200, quick release, end effector, claw, quad pincer, plasti-dip
+
+_This page was written by Tyler Stagge._
