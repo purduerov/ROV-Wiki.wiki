@@ -52,4 +52,4 @@ We got quite the bang for our buck on our aluminum sheet stock:
 ## Keywords
 frame, aluminum, water-jet, mortise, tenon
 
-This page was written by Tyler Stagge.
+_This page was written by Tyler Stagge._
