@@ -3,7 +3,7 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ## X13: _ROV Triton_
 **2019-2021, Captain Grant Geyer**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/ROV%20X12_0005.png)
-[Qualifying Video](https://www.youtube.com/watch?v=LLdWLpjvKGs)
+[Qualifying Video](https://www.youtube.com/watch?v=LLdWLpjvKGs)  
 _ROV Triton_ remains under development, since the competition for which it was design was delayed a full year due to COVID. Thanks to that additional time for iterative improvement and the design's high performance ceiling, _Triton_ has the potential to be our best ROV since _PotaTOS_.
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
