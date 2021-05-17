@@ -1,6 +1,6 @@
 Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **ROV family lineage**, with links to most all relevant pages.
 
-## X12: _ROV Triton_
+## X13: _ROV Triton_
 **2019-2021, Captain Grant Geyer**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/ROV%20X12_0005.png)
 _ROV Triton_ remains under development, since the competition for which it was design was delayed a full year due to COVID. Thanks to that additional time for iterative improvement and the design's high performance ceiling, _Triton_ has the potential to be our best ROV since _PotaTOS_.
@@ -10,10 +10,11 @@ _ROV Triton_ remains under development, since the competition for which it was d
 - Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Surface Scraper | Tape Measure Tool
 - [Frame](https://github.com/purduerov/ROV-Wiki/wiki/X12-Frame) | Foam | Customized Thrusters
 ### Electrical ([X12 Git](https://github.com/purduerov/X12-Super) | [X13 Git](https://github.com/purduerov/X13-Super))
-- SID
-- "X12" Stack: Backplane | QuadESCs | Bricks Boards | Power Distribution | Power Conversion | Pi Shield | Camera Boards
-- "X13" Stack: Backplane | ESC Adapter | ESC Controller | Bricks Boards | Power Distribution | Power Conversion | Pi Shield | Camera Boards
-### Software ([Git](https://github.com/purduerov/X12-Core))
+- [X13 SID](https://app.diagrams.net/#G17_2jq4fHegklEKAir-AULm1paMONq0w1)
+- [X12 SID](https://drive.google.com/file/d/1RsqTKRdgTUFQarcX1mFVg6cKXVH8lQmE/view?usp=sharing)
+- "X12" Stack: Bricks Boards | Power Distribution | Power Conversion | Backplane | QuadESCs | Pi Shield | Solenoid Board | Camera Boards
+- "X13" Stack: Bricks Boards | Power Distribution | Power Conversion | Backplane | ESC Adapter | ESC Controller | Pi Shield | Solenoid Boards | Camera Boards
+### Software ([X12 Git](https://github.com/purduerov/X12-Core) | [X13 Git](https://github.com/purduerov/X13-Core))
 - ROS
 - Front End
 
