@@ -38,7 +38,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 - Frame | Foam | Thruster Mounts
 ### Electrical
 - SID
-- Boards: Backplane | ESC Boards | Power Distribution | Power Conversion
+- Boards: Backplane | ESC Boards | Power Distribution | Power Conversion | Pi Shield | Solenoid Board
 ### Software ([Git](https://github.com/purduerov/X11-Core))
 
 ***
