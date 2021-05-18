@@ -1,4 +1,4 @@
-## [Home](wiki/Home)
+## [Home](Home)
 ## Mechanical
 Tools
 
