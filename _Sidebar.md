@@ -17,9 +17,9 @@ PCBs
 ROS
 
 ## Organization
-[ROV Team Structure](wiki/Team-Structure)
+[ROV Team Structure](Team-Structure)
 
-[IEEE](wiki/IEEE-structure)
+[IEEE](IEEE-structure)
 
 MATE
 
@@ -30,6 +30,6 @@ Training
 
 References
 
-[Bad Assumptions](wiki/bad-assumptions)
+[Bad Assumptions](bad-assumptions)
 
-[Good Questions](wiki/good-questions)
+[Good Questions](good-questions)
