@@ -1,4 +1,4 @@
-See [this example](https://github.com/purduerov/ROV-Wiki/wiki/X12-Backplane) for reference when filling out this template.
+See [this example](wiki/X12-Backplane) for reference when filling out this template.
 
 IMAGE OF PCB, potentially including its place on the relevant ROV
 

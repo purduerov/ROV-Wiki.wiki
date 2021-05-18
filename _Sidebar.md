@@ -1,4 +1,4 @@
-## [Home](Home)
+## [Home](wiki/Home)
 ## Mechanical
 Tools
 
@@ -17,13 +17,19 @@ PCBs
 ROS
 
 ## Organization
-[ROV Team Structure](Team-Structure.md)
+[ROV Team Structure](wiki/Team-Structure)
 
-IEEE
+[IEEE](wiki/IEEE-structure)
 
 MATE
 
 ## Resources
+Contributing to the wiki
+
 Training
 
 References
+
+[Bad Assumptions](wiki/bad-assumptions)
+
+[Good Questions](wiki/good-questions)

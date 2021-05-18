@@ -44,6 +44,11 @@ binder panel jacks.
 #### Other notes: what else about your board should be mentioned?
 
 #### What errors/mistakes were made?
+Pinout
+ESC spacing
+GND current
+Connector sizes
+Connector heights/facing
 
 #### If you had to do it over again, what might you change?
 (For this question and the previous one, go back to the board/schematic in eagle and either change them if it can be done quickly enough, or make a note for the future)
