@@ -4,7 +4,7 @@ _**This page is a work in progress**_
 
 |  |  Enclosure Summary |
 | ------------- | ------------- |
-| Vehicle  | X11, ROV Remora |
+| Vehicle  | X11, ROV _Remora_ |
 | Houses | Power electronics |
 | Seal Type | Face seal, gasket |
 | Contributors | Tyler Stagge |

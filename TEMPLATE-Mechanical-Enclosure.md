@@ -2,7 +2,7 @@ IMAGE OF ENCLOSURE, potentially including its place on the relevant ROV
 
 |  |  Enclosure Summary |
 | ------------- | ------------- |
-| Vehicle  | {XN, ROV XXXX, with link} |
+| Vehicle  | {XN, ROV _XXXX_, with link} |
 | Houses | {Power, Logic, Solenoids, Power and Logic} |
 | Seal Type | {Face seal, o-ring; Face seal, gasket; Gland seal}  |
 | Contributors | {Names} |

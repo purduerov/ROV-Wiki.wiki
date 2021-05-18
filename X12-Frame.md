@@ -4,7 +4,7 @@ _**This page remains a work in progress.**_
 
 |  |  Frame Summary |
 | ------------- | ------------- |
-| Vehicle  | X12, ROV Triton |
+| Vehicle  | X12, ROV _Triton_ |
 | Construction | Water-jet 6061 aluminum |
 | Contributors | Tyler Stagge |
 | Success?  | Yes |

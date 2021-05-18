@@ -4,7 +4,7 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 **2019-2021, Captain Grant Geyer**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/ROV%20X12_0005.png)
 [Qualifying Video](https://www.youtube.com/watch?v=LLdWLpjvKGs)  
-_ROV Triton_ remains under development, since the competition for which it was design was delayed a full year due to COVID. Thanks to that additional time for iterative improvement and the design's high performance ceiling, _Triton_ has the potential to be our best ROV since _PotaTOS_.
+ROV _Triton_ remains under development, since the competition for which it was design was delayed a full year due to COVID. Thanks to that additional time for iterative improvement and the design's high performance ceiling, _Triton_ has the potential to be our best ROV since _PotaTOS_.
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
 - Enclosures:  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
@@ -21,7 +21,7 @@ _ROV Triton_ remains under development, since the competition for which it was d
 
 ***
 
-## X11: _ROV Remora_
+## X11: ROV _Remora_
 **2018-2019, Captain Alex Ruffino**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X11_Remora/ROV%20X11_0002.png)
 [Tech Report](https://drive.google.com/file/d/1DEOIFj0Ps23MdPuZrdiOhDCPmdY_Ezox/view) |
@@ -30,10 +30,10 @@ _ROV Triton_ remains under development, since the competition for which it was d
 [Qualifying Video](https://www.youtube.com/watch?v=v-kfQgZYeDQ&t=146s) |
 [Season Pictures](https://drive.google.com/drive/folders/19eC-axvuhQY5E2BVIHMtJZG3kDjlYuen)
 
-_ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, ROS, and pneumatics resulted in a plethora of integration issues that reduced available testing time. The ambitious Delta Power Tube was overly complex and demanded onerously tight electrical-mechanical integration for little benefit. Ultimately, X11 was operable for about 30 seconds during competition due to electrical issues and flooding of the Logic Tube.
+ROV _Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, ROS, and pneumatics resulted in a plethora of integration issues that reduced available testing time. The ambitious Delta Power Tube was overly complex and demanded onerously tight electrical-mechanical integration for little benefit. Ultimately, X11 was operable for about 30 seconds during competition due to electrical issues and flooding of the Logic Tube.
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcZzK2kk3MKMOl61Z4CNOkAogHeBois9aexsMylX4aW39e#/home))
-- Enclosures:  [Delta Power Tube](https://github.com/purduerov/ROV-Wiki/wiki/X11-Delta-Power-Tube)  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
+- Enclosures:  [Delta Power Tube](X11-Delta-Power-Tube.md)  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures
 - Tools:  Primary Manipulator (PM) | Marker Tool | Grouter | Micro-ROV
 - Frame | Foam | Thruster Mounts
 ### Electrical
@@ -43,7 +43,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 
 ***
 
-## X10: _ROV Cetacean_
+## X10: ROV _Cetacean_
 **2017-2018, Captain Alex Ruffino**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X10_Cetacean/ROV%20X10_0002.png)
 [Tech Report](https://drive.google.com/file/d/1mRLHuegH-IFjD2IL0gEoUkV6qrC0NQOq/view) |
@@ -61,7 +61,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 
 ***
 
-## X9: _ROV Cephalopod_
+## X9: ROV _Cephalopod_
 **2016-2017, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X9_Cephalopod/X9_0007_Render.JPG)
 [Tech Report](https://drive.google.com/file/d/0B7b8J6sbp7ReZjlJVXdBc0dWQUU/view) |
@@ -79,7 +79,7 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 
 ***
 
-## X8: _ROV Maelstrom_
+## X8: ROV _Maelstrom_
 **2015-2016, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X8_Maelstrom/ROV%20X8_Photo_IEEEHistoryPage.png)
 [Tech Report](https://drive.google.com/file/d/0B7b8J6sbp7ReN2FlcVI0NWJ0Ymc/view) |
@@ -94,48 +94,48 @@ _ROV Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, RO
 
 ***
 
-## X7: _ROV Cerulean_
+## X7: ROV _Cerulean_
 **2014-2015, Captain Kyle Rakos**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X7_Cerulean/ROV%20X7_Photo_IEEEHistoryPage.png)
 
 ***
 
-## X6: _ROV Incompetence_
+## X6: "ROV _Incompetence_"
 **2013-2014, Captain Michael Hiyashi**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X6_Incompetence/ROV%20X6_Photo_IEEEHistoryPage.png)
 
 ***
 
-## X5: _ROV Model N_
+## X5: ROV _Model N_
 **2012-2013, Captain Michael Hiyashi**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X5_ModelN/ROV%20X5_Photo_IEEEHistoryPage.png)
 
 ***
 
-## X4: _ROV PotaTOS_
+## X4: ROV _PotaTOS_
 **2011-2012, Captain Seth Baklor**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X4_PotaTOS/ROV%20X4_Photo_IEEEHistoryPage.png)
 
 ***
 
-## X3: _ROV Hybris_
+## X3: ROV _Hybris_
 **2010-2011, Captain Seth Baklor**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X3_Hybris/ROV%20X3_IEEEHistoryPage.png)
 
 ***
 
-## X2: _ROV Competence_
+## X2: ROV _Competence_
 **2009-2010, Captain Seth Baklor**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X2_Competence/ROV%20X2_Photo_IEEEHistoryPage.png)
 
 ***
 
-## X1: _ROV Osprey_
+## X1: ROV _Osprey_
 **2008-2009, Captain Seth Baklor**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X1_Osprey/ROV%20X1_Photo_IEEEHistoryPage.png)
 
 ***
 
-## X0: _ROV Sugrak_
+## X0: ROV _Sugrak_
 **2008, Captain Seth Baklor**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X0_Sugrak/ROV%20X0_Photo_IEEEHistoryPage.png)

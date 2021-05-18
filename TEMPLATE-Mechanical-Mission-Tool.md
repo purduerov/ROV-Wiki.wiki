@@ -4,7 +4,7 @@ IMAGE OF TOOL, potentially including its place on the relevant ROV
 
 |  |  Mission Tool Summary |
 | ------------- | ------------- |
-| Vehicle  | {XN, ROV XXXX, with link} |
+| Vehicle  | {XN, ROV _XXXX_, with link} |
 | Power  | {Brushless motor, pneumatics, unpowered}  |
 | Contributors | {Names} |
 | Predecessors | {Previous tools that directly inspired it} |
