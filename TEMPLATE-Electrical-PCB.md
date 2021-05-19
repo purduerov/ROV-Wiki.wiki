@@ -12,6 +12,9 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 [SID Link]()
 [REPO Link]()
 
+## Description of Board
+
+## Development and Testing Notes
 #### What purpose does this board serve?
 
 #### To what boards (or enclosures etc) does it connect?
@@ -40,13 +43,16 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 #### If you had to do it over again, what might you change?
 (For this question and the previous one, go back to the board/schematic in eagle and either change them if it can be done quickly enough, or make a note for the future)
 
-#### Links
+
+## Contributors
+
+## Links
 Any addition links if relevant
 
-#### Side Notes
+## Side Notes
 - Any fun side details
 
-#### Keywords
+## Keywords
 Search keywords.
 
 #### Tech Report Paragraph
