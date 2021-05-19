@@ -4,7 +4,7 @@
 ##### Repo Setup
 To use an editor on your computer and interact with github, you will need to clone
 **two** repos. First there is the actual [ROV-Wiki repo](https://github.com/purduerov/ROV-Wiki.git)
-(and [ssh link](git@github.com:purduerov/ROV-Wiki.git)). Then there is the
+(and ssh link: `git@github.com:purduerov/ROV-Wiki.git`). Then there is the
 [wiki pages repo](https://github.com/purduerov/ROV-Wiki.wiki.git) (notice the extra `.wiki`) in
 the address. I have both cloned to a folder (ROV-Wiki) with the plain repo and wiki repo each as
 subfolders.

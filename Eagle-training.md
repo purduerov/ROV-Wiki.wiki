@@ -1,6 +1,6 @@
 # Eagle Training
 
-_Part of [Training](wiki/Training)._
+_Part of [Training](Training)._
 
 Eagle Workshop Parts:
 1. Schematics: [Video](https://www.youtube.com/watch?v=aK8EwjdhoNc)
@@ -12,7 +12,7 @@ Eagle Workshop Parts:
 
 [Connector CAD & Other Tricks]() ([written](https://docs.google.com/document/d/1ftjqeaHxkE-HlBwJm5cAb0GR3-z2Z5hBWO4OUobEftU/edit))  
 [Graphics](https://www.youtube.com/watch?v=h21465nD3F4) ([written](https://docs.google.com/document/d/1I2j-QKQrCqZSEhjoxBVrPI7ZJMRd3uBIvBTa7-v7LVw/edit))  
-[Interfacing Connector Tutorial](wiki/Eagle-interfacing-connectors)
+[Interfacing Connector Tutorial](Eagle-interfacing-connectors)
 
 
 

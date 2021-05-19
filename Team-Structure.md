@@ -8,7 +8,7 @@
         said calls. For access, contact the current captain.
 - **Google Drive**: Google drive stores many of the files accumulated over the design cycle. This
         could be order lists, BOMs, pictures, meeting notes, and more. For access, contact the
-        current captain at rov@purdueieee.org.
+        current captain.
 - **GitHub Wiki**: What you're reading right now. This contains a comprehensive history of designs,
         resources for learning, and more.
 - **GitHub**: The storage mechanical for the Software and Embedded teams' code and the electrical

@@ -1,6 +1,6 @@
 # Eagle Interfacing Connector Tutorial
 
-_Part of [Eagle Training](wiki/Eagle-training)._
+_Part of [Eagle Training](Eagle-training)._
 
 [Video]()
 

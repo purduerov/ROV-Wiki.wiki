@@ -12,10 +12,10 @@
 
 
 ## Electrical
-* [Eagle](wiki/Eagle-training)
+* [Eagle](Eagle-training)
 * Good PCB design
 * Embedded
-* [Git](wiki/Electrical-git)
+* [Git](Electrical-git)
 * Soldering
 * Desoldering, flywiring, etc
 * Prototyping
