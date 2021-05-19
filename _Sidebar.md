@@ -23,12 +23,12 @@ ROS
 
 MATE
 
+[Acronyms](acronyms)
+
 ## Resources
-Contributing to the wiki
+[Contributing to the wiki](Wiki-contributing)
 
-Training
-
-References
+[Training and References](Training)
 
 [Bad Assumptions](bad-assumptions)
 

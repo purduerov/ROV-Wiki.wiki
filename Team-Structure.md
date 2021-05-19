@@ -3,9 +3,9 @@
 ## Software Tools:
 - **Slack**: Slack is the primary form of communication for the team. There are various channels
         to support technical teams, project groups, subsystems, and social things! For access,
-        contact the current captain at rov@purdueieee.org.
+        contact the current captain.
 - **Discord**: Discord is used for calls that don't need to be recorded and sending messages during
-        said calls. For access, contact the current captain at rov@purdueieee.org.
+        said calls. For access, contact the current captain.
 - **Google Drive**: Google drive stores many of the files accumulated over the design cycle. This
         could be order lists, BOMs, pictures, meeting notes, and more. For access, contact the
         current captain at rov@purdueieee.org.
@@ -16,7 +16,7 @@
 - **GrabCAD**: Storage for the mechanical team's designs and parts. Contact the mechanical lead
         for access.
 - **Microsoft Teams**: Used for design reviews that should be recorded for members to review.
-        For access, contact the current captain at rov@purdueieee.org.
+        For access, contact the current captain.
 - **YouTube**: Videos from pool tests and tutorials. Check it out
         [here](https://www.youtube.com/channel/UCulNgY7xUYSKOSEMDmpFFqA)!
 
