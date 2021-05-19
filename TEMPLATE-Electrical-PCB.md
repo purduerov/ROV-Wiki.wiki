@@ -14,11 +14,13 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 
 ## Description of Board
 
-## Development and Testing Notes
-Include photos
 #### What purpose does this board serve?
 
 #### To what boards (or enclosures etc) does it connect?
+
+## Development and Testing Notes
+Include photos
+
 
 #### What priorities did you have in your design? What design considerations did you have? What methodologies did you follow? (routing a differential pair, keeping something separate for isolation, etc)
 
