@@ -6,7 +6,7 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 | ------------- | ------------- |
 | Vehicle  | {XN, ROV _XXXX_, with link} |
 | Contributors | {Names} |
-| Predecessors | {Previous tools that directly inspired it} |
+| Predecessors | {Previous board(s) that directly inspired it} |
 | Success?  | {Yes;  Yes, but with flaws; Mostly a failure; Complete failure} |
 
 [SID Link]()
