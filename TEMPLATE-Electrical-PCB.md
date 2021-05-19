@@ -45,6 +45,7 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 
 
 ## Contributors
+Who all worked on it? Include this section if the table cell at the top is insufficient.
 
 ## Links
 Any addition links if relevant
