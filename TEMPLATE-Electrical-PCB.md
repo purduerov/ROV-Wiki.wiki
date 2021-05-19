@@ -15,6 +15,7 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 ## Description of Board
 
 ## Development and Testing Notes
+Include photos
 #### What purpose does this board serve?
 
 #### To what boards (or enclosures etc) does it connect?
@@ -55,8 +56,3 @@ Any addition links if relevant
 
 ## Keywords
 Search keywords.
-
-#### Tech Report Paragraph
-_Summarize the first three questions above into a paragraph for our technical report_
-
-#### Pictures
