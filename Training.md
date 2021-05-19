@@ -14,7 +14,7 @@
 ## Electrical
 * [Eagle](Eagle-training)
 * Good PCB design
-* Embedded
+* [Embedded](Electrical-embedded)
 * [Git](Electrical-git)
 * Soldering
 * Desoldering, flywiring, etc
@@ -23,6 +23,7 @@
 * Purdue Senior Design
 * EEV Blog and EEV Blog Forums
 * ESC programming
+* [Communication Protocols](electrical-comm)
 
 ## Software
 * Git

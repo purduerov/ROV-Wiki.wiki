@@ -10,7 +10,7 @@ Eagle Workshop Parts:
 3. Libraries [Video](https://www.youtube.com/watch?v=zitXzpgrvZY)
 [Written](https://docs.google.com/document/d/1_Byc-mfMc4NmwqSi5oBMywqEuFlJE030hHTgOCpVOqs/edit)
 
-[Connector CAD & Other Tricks]() ([written](https://docs.google.com/document/d/1ftjqeaHxkE-HlBwJm5cAb0GR3-z2Z5hBWO4OUobEftU/edit))  
+[Connector CAD & Other Tricks](https://www.youtube.com/watch?v=Ddnby1zbowQ) ([written](https://docs.google.com/document/d/1ftjqeaHxkE-HlBwJm5cAb0GR3-z2Z5hBWO4OUobEftU/edit))  
 [Graphics](https://www.youtube.com/watch?v=h21465nD3F4) ([written](https://docs.google.com/document/d/1I2j-QKQrCqZSEhjoxBVrPI7ZJMRd3uBIvBTa7-v7LVw/edit))  
 [Interfacing Connector Tutorial](Eagle-interfacing-connectors)
 

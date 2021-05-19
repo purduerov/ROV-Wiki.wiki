@@ -23,11 +23,12 @@ something technical with widespread use.
 | PoEoB | Power Over Ethernet Over Binder | Using an 8 pin binder cable to run PoE.|
 | BWEAP | Binder with Ethernet and Power | Using an 8 pin binder to send 2 ethernet pairs and 5V and GND on the other 4 wires. It uses an easily available voltage and avoids additional conversion at the receiving end.|
 | IC | Integrated Circuit | Any electrical component with transistors solder to a PCB. These can be gate drivers, microcontrollers, etc.
-| SPI | Serial Peripheral Interface | A communication protocol for ICs. It requires at least 4 wires, but it fast and straightforward.|
-| UART | Univeral Asynchronous Receiver-Transmitter | A communication protocol for ICs. No clock signal is needed (hence Asynchronous). Common in UART to USB converters for simple devices (like an Arduino) to communicate with a computer.|
-| I<sup>2</sup>C | Inter-Integrated Circuit | A two wire bus based communication protocol that uses pull-up resistors to support multiple slave devices and masters too. All devices have a 7 bit address in standard I<sup>2</sup>C.|
-| CAN | Controller Area Network | A differential, asynchronous bus based communication protocol developed in the automotive industry for communication between micro controllers.|
-| USB | Universal Serial Bus | A differential pair communication protocol (not truly a bus) for fast communication.|
+| [SPI](electrical-comm-spi) | Serial Peripheral Interface | A communication protocol for ICs. It requires at least 4 wires, but it fast and straightforward.|
+| [UART](electrical-comm-uart) | Univeral Asynchronous Receiver-Transmitter | A communication protocol for ICs. No clock signal is needed (hence Asynchronous). Common in UART to USB converters for simple devices (like an Arduino) to communicate with a computer.|
+| [I<sup>2</sup>C](electrical-comm-i2c) | Inter-Integrated Circuit | A two wire bus based communication protocol that uses pull-up resistors to support multiple slave devices and masters too. All devices have a 7 bit address in standard I<sup>2</sup>C.|
+| SMBus & PMBus | System- and Power Management Bus | Basically a subset of I<sup>2</sup>C with a defined set of commands and extra bells and whistles. See I<sup>2</sup>C for more detail.
+| [CAN](electrical-comm-can) | Controller Area Network | A differential, asynchronous bus based communication protocol developed in the automotive industry for communication between micro controllers.|
+| [USB](electrical-comm-usb) | Universal Serial Bus | A differential pair communication protocol (not truly a bus) for fast communication.|
 | PWM | Pulse Width Modulation | A "square wave" of a fixed or varying duty cycle.|
 | ESC | Electronic Speed Controller | An electrical device for driving BLDC motors. It produces special three phase PWM power which mimics the 3 phase sine power needed to drive them.|
 | BJT | Bipolar Junction Transistor | A type of transistor. Analysis models it as current based.|
