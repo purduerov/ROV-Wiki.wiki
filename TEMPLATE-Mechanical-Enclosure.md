@@ -6,8 +6,8 @@ IMAGE OF ENCLOSURE, potentially including its place on the relevant ROV
 | Houses | {Power, Logic, Solenoids, Power and Logic} |
 | Seal Type | {Face seal, o-ring; Face seal, gasket; Gland seal}  |
 | Contributors | {Names} |
-| Predecessors | {Previous tools that directly inspired it} |
-| Successors | {Subsequent tools that developed upon the design} |
+| Predecessors | {Previous enclosures that directly inspired it} |
+| Successors | {Subsequent enclosures that developed upon the design} |
 | Success?  | {Complete failure; Mostly a failure; Yes, but with flaws; Yes} |
 
 ## Description of the Enclosure
