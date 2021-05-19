@@ -1,4 +1,4 @@
-Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **ROV family lineage**, with links to most all relevant pages.
+Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **ROV family lineage**, with links to most relevant pages.
 
 ## X13: _ROV Triton_
 **2019-2021, Captain Grant Geyer**
