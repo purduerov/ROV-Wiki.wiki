@@ -1,6 +1,7 @@
 ## Bad Assumptions to Make While Designing Something
 ##### And the correct mindset to have in response to them.
 
+### General
 * This was done last year, so it's correct. 
     - _Mistakes are made and not always corrected. Don't assume that because something was done
     last year that it is correct._
@@ -10,6 +11,14 @@
 * My (mechanical/electrical/software) issue can be fixed by (mechanical/electrical/software).
     - _Other technical teams usually can't compensate for another technical team's issues. Make
     sure things work._
+* I don't need to prototype my design.
+    - _If you're making a new design, prototype it to show it works how you think. Changing
+    to a new design and not prototyping it is a ripe way to cause delays and integration issues._
+* I don't need to test this new part.
+    - _If you are using a new part, order it early and test it. This could be something
+     like a new ESC or Solenoid that functions differently than one might think._
+
+### Mechanical
 * My tool works because it works in air.
     - _Tools behave very differently in water. Water dampens movement and changes buoyancy. And
     piloting and using it on the ROV is another matter._
@@ -59,12 +68,8 @@
 * Machining/3D printing can produce any geometry.
     - _Machining/3D printing cannot produce any geometry so make something conducive to
     and feasible for those methods._
-* I don't need to prototype my design.
-    - _If you're making a new design, prototype it to show it works how you think. Changing
-    to a new design and not prototyping it is a ripe way to cause delays and integration issues._
-* I don't need to test this new part.
-    - _If you are using a new part, order it early and test it. This could be something
-     like a new ESC or Solenoid that functions differently than one might think._
+
+### Electrical
 * Power will never fail.
     - _Under some circumstances, the power to a board will fail._
 * My board will not need to be tested.
