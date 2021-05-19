@@ -1,5 +1,5 @@
 ## Bad Assumptions to Make While Designing Something
-##### And the correct mindset to have in response to them.
+**And the correct mindset to have in response to them.**
 
 ### General
 * This was done last year, so it's correct. 
