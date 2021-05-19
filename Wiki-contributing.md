@@ -10,8 +10,7 @@ the address. I have both cloned to a folder (ROV-Wiki) with the plain repo and w
 subfolders.
 
 ### Web interface
-Don't be bad. Just use the command line interface.
-^Fuck you Grant. This is just a wiki. Feel free to upload pictures through the web interface.
+Don't be bad. Just use the command line interface. <= Fuck you Grant. This is just a wiki. Feel free to upload pictures through the web interface.
 
 ### File/Folder Structure
 All wiki page files are stored as Markdown files in the wiki repo with no sub folders.
