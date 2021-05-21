@@ -5,9 +5,9 @@ _Part of [Eagle Training](Eagle-training)._
 [Video]()
 
 Making connectors that interface between multiple boards is a critical thing to get
-whenever there is a design with multiple boards. Any number of things can go wrong:
-the spacing between connectors could be different and the boards can plug in, one
-board could face backwards, the pinout could be mirrored, signals could be left
+right whenever there is a design with multiple boards. Any number of things can go
+wrong: the spacing between connectors could be different and the boards can plug in, 
+one board could face backwards, the pinout could be mirrored, signals could be left
 unrouted, some boards might not fit, and the list goes on. The goal of a good Eagle
 connector between two boards is to prevent all of this.
 

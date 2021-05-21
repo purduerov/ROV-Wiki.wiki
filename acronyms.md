@@ -34,5 +34,9 @@ something technical with widespread use.
 | BJT | Bipolar Junction Transistor | A type of transistor. Analysis models it as current based.|
 | NPN & PNP | Negative and Positive | The two variants of BJTs.|
 | MOSFET | Metal Oxide Semiconductor Field Effect Transistor | A transistor type. These tend to be more common. N-MOS or N-FET and P- are the two common variants.|
+| SBC | Single Board Computer | Products like a Raspberry Pi which are full fledged computers, but with lower specs and small form factors.|
+| MPEG | Moving Picture Experts Group | A camera stream format.|
+| FFMPEG | Fast Forward MPEG | A program that streams videos.|
+| IPC | Inter-Process Communication | -- |
 
-Tags: Acronyms, Abbreviations
+Tags: Acronyms, Abbreviations, terminology

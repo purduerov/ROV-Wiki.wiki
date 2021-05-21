@@ -56,9 +56,19 @@ the message, every device on the CAN bus ACKs a message to indicate the message 
 correctly and they received it. Remember, messages have IDs, not ICs.
 * (other)
 
+**Bit stuffing**: In any --------------------
+
 
 ## ROV's Use of CAN
- 
+
+##### IDs / addresses
+| ID | Use |
+| --- | --- |
+| 0x201-0x203 | ESC control messages from Pi 1-3 |
+| 0x204 | Solenoid control messages from Pi |
+| 0x206 | ESC control messages to an ESC not in the system |
+| 0x301-0x303 | ESC telemetry info from microcontrollers |
+
 
 References:
 * [CAN Bus page on Wikipedia](https://en.wikipedia.org/wiki/CAN_bus) 
