@@ -5,11 +5,15 @@ _Part of [Communication Protocols](electrical-comm)._
 | Property | |
 | ---- | ---- |
 | Use | Communication between microcontrollers |
-| Wires | 2 - CAN High and Low (also TX and RX to/from transceiver)
+| Wires | 2 - CAN High and Low (also TX and RX to/from transceiver) |
 | Clock | No clock |
 | Drive | Differential |
 | Bus | Yes |
+| Data rate | 1 Mbit/s |
+| Usual lengths | Up to 40 meters (at 1Mbit/s) |
 
+_Disclaimer_: We use high speed CAN with two terminations (not low speed, fault tolerant) and
+    this page is written to describe that variant.
 
 CAN stands for Controller Area Network. It was developed in the 1980s for automotive use
 to meet the specific demands of vehicle systems. It has since undergone several revisions
@@ -35,40 +39,51 @@ Both should be kept close to the same length to avoid skew.
 
 
 #### CAN Messages
-CAN messages are transmitted on the bus with 1s (dom/rec) and 0s (dom/rec). When a transceiver
-does not drive the CAN lines high and low and leaves them floating, the termination will
+CAN messages are transmitted on the bus with 1s (reccessive) and 0s (dominant). When no transceiver
+drives the CAN lines high and low and instead leaves them floating, the termination will
 bring them to the same voltage of half VDD; this is known as a recessive bit. When a
 transceiver drives high high and low low, a dominant bit is put on the bus. Dominant bits
 will dominate (for lack of a better word) recessive bits and be put on the bus. This allows for
-multiple devices to try to talk on the bus without fighting each other and causing damage. This
+multiple devices to try to talk on the bus without fighting each other and causing damage. Messages
+with a lower ID (and more 0s/dominant bits) will resolve earlier and thus have a higher priority. This
 is similar to the open drain nature of I<sup>2</sup>C and the address resolution phase of it.
 
 
 CAN messages have several components:
 * ID - Unlike I<sup>2</sup>C where each IC on the bus has it's own ID, each CAN _message_ has its
 own ID. Much like I<sup>2</sup>C, multiple bus transactions may be started at the same time,
-and the XXXXXX address will "win" due to more dominant bits. Addresses are XX bits in regular CAN
-and 29? bits in extended address CAN.
+and the lower address will "win" due to more dominant bits. Addresses are 11 bits in regular CAN
+and 29 bits in extended ID CAN.
 * Data - 8 bytes of data are sent in every CAN message.
-* CRC - 
+* CRC - A 15 bit CRC is made for receivers to check that all data was transmitted and received correctly.
 * ACK - Unlike I<sup>2</sup>C where a slave device which the address ACKs to confirm they got
 the message, every device on the CAN bus ACKs a message to indicate the message was sent
 correctly and they received it. Remember, messages have IDs, not ICs.
 * (other)
 
-**Bit stuffing**: In any --------------------
+**Bit stuffing**: In any asynchronous protocol, the different timing of transmitter and receiver
+clocks is also a concern. If one device sends 8 lows, a receiver may read that as 7 or 9 lows. In
+[UART](), this is mitigated by sending single bytes at a time with start and stop bits. In CAN with
+longer messages, bit stuffing is used (bit stuffing is also used in USB). If 5 of the same bit
+(dominant or recessive) are sent in a row, the a bit of the opposite value (recessive or dominant)
+is always sent after the fifth so that the timing between sender and receiver is maintained. 
 
 
 ## ROV's Use of CAN
 
+
 ##### IDs / addresses
 | ID | Use |
 | --- | --- |
-| 0x201-0x203 | ESC control messages from Pi 1-3 |
+| 0x201-0x203 | ESC control messages from Pi to quad ESCs 1-3 |
 | 0x204 | Solenoid control messages from Pi |
 | 0x206 | ESC control messages to an ESC not in the system |
 | 0x301-0x303 | ESC telemetry info from microcontrollers |
 
 
+##### Common Issues
+* **No buffer space available** - 
+
 References:
 * [CAN Bus page on Wikipedia](https://en.wikipedia.org/wiki/CAN_bus) 
+* [CAN Bus According to Pete - SparkFun](https://www.youtube.com/watch?v=YvsGuK9Up0E)

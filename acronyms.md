@@ -18,7 +18,7 @@ something technical with widespread use.
 | CAM | CAM | CAM.|
 | CNC | CNC | CNC.| 
 | ROS | Robot Operating System | Not technical an OS, but a network for communication in a robot.|
-| Git | - | A version control system for software. Not technically an acronym, though the creator Linus Torvalds have suggested [several interpretations](https://en.wikipedia.org/wiki/Git#Naming). 
+| Git | - | A version control system for software. Not technically an acronym, though the creator Linus Torvalds has suggested [several interpretations](https://en.wikipedia.org/wiki/Git#Naming). 
 | PoE | Power Over Ethernet | The several ethernet standards that transmit 48V DC power over the unused (4,5,7,8) or used pairs (1,2,3,6) in ethernet.| 
 | PoEoB | Power Over Ethernet Over Binder | Using an 8 pin binder cable to run PoE.|
 | BWEAP | Binder with Ethernet and Power | Using an 8 pin binder to send 2 ethernet pairs and 5V and GND on the other 4 wires. It uses an easily available voltage and avoids additional conversion at the receiving end.|
@@ -30,10 +30,15 @@ something technical with widespread use.
 | [CAN](electrical-comm-can) | Controller Area Network | A differential, asynchronous bus based communication protocol developed in the automotive industry for communication between micro controllers.|
 | [USB](electrical-comm-usb) | Universal Serial Bus | A differential pair communication protocol (not truly a bus) for fast communication.|
 | PWM | Pulse Width Modulation | A "square wave" of a fixed or varying duty cycle.|
+| DC | Direct Current | Current (and voltages) that maintain a fixed value and don't varying with time.|
+| AC | Alternating Current | Current (and voltages) that alternate between positive and negative with time, generally in a sinusoid.|
+| BLDC | BrushLess Direct Current (Motor) | A type of motor (really a PMAC motor) that can be driven from a DC source with an ESC.
+| PMAC | Permanent Magnet Alternating Current (motor) | A motor with magnets on the rotor (rotating part) and windings on the stator (stationary part) to create torque and rotation. 
 | ESC | Electronic Speed Controller | An electrical device for driving BLDC motors. It produces special three phase PWM power which mimics the 3 phase sine power needed to drive them.|
 | BJT | Bipolar Junction Transistor | A type of transistor. Analysis models it as current based.|
 | NPN & PNP | Negative and Positive | The two variants of BJTs.|
 | MOSFET | Metal Oxide Semiconductor Field Effect Transistor | A transistor type. These tend to be more common. N-MOS or N-FET and P- are the two common variants.|
+| LDO | Low DropOut (regulator) | A type of linear regulator with a very low dropout voltage (the amount the input must be above the output).|
 | SBC | Single Board Computer | Products like a Raspberry Pi which are full fledged computers, but with lower specs and small form factors.|
 | MPEG | Moving Picture Experts Group | A camera stream format.|
 | FFMPEG | Fast Forward MPEG | A program that streams videos.|
