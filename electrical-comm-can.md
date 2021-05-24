@@ -1,4 +1,5 @@
 # CAN
+### Controller Area Network
 
 _Part of [Communication Protocols](electrical-comm)._
 

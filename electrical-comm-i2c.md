@@ -1,4 +1,5 @@
 # I<sup>2</sup>C
+### Inter-Integrated Circuit
 
 _Part of [Communication Protocols](electrical-comm)._
 
@@ -12,6 +13,8 @@ _Part of [Communication Protocols](electrical-comm)._
 | Data rate | 100 kHz (standard), 400 kHz (fast mode), 1 MHz (fast mode plus), ... |
 | Usual lengths | Usually within several directly connected PCBs, but can be longer depending on bus capacitance and data speed. |
 
+
+I<sup>2</sup>C stands for Inter-Integrated Circuit (and is pronounced eye-squared-sea).
 
 #### Wiring
 

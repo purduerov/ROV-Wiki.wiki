@@ -40,5 +40,5 @@ make them yourself.
 * connector pinout matches
 * Connector accessibility
 * Programming signals are in correct order on header and connector to proper pins.
-
+* If there are many unused pads on a micro or large IC, anchor some of them with a via
    

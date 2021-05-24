@@ -8,7 +8,7 @@ Frames
 
 Other
 
-## Electrical
+## [Electrical](Electrical)
 SIDs
 
 PCBs
