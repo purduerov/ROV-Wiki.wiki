@@ -11,9 +11,9 @@ ROV _Triton_ remains under development, since the competition for which it was d
 - Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Surface Scraper | Tape Measure Tool
 - [Frame](https://github.com/purduerov/ROV-Wiki/wiki/X12-Frame) | Foam | Customized Thrusters
 ### Electrical ([X12 Git](https://github.com/purduerov/X12-Super) | [X13 Git](https://github.com/purduerov/X13-Super))
-- [X13 SID](https://app.diagrams.net/#G17_2jq4fHegklEKAir-AULm1paMONq0w1)
 - [X12 SID](https://drive.google.com/file/d/1RsqTKRdgTUFQarcX1mFVg6cKXVH8lQmE/view?usp=sharing)
-- "X12" Stack: Bricks Boards | Power Distribution | Power Conversion | Backplane | QuadESCs | Pi Shield | Solenoid Board | Camera Boards
+- [X13 SID](https://app.diagrams.net/#G17_2jq4fHegklEKAir-AULm1paMONq0w1)
+- "X12" Stack: Bricks Boards | Power Distribution | Power Conversion | [Backplane](X12-Backplane) | QuadESCs | Pi Shield | Solenoid Board | Camera Boards
 - "X13" Stack: Bricks Boards | Power Distribution | Power Conversion | Backplane | ESC Adapter | ESC Controller | Pi Shield | Solenoid Boards | Camera Boards
 ### Software ([X12 Git](https://github.com/purduerov/X12-Core) | [X13 Git](https://github.com/purduerov/X13-Core))
 - ROS
