@@ -18,10 +18,10 @@ old servo motor control that many controllers could easily output in the early d
 and simplest to cover is "PWM". Unlike normal PWM fed to an LED or your choice of component in which the
 duty cycle and frequency matter most, the "PWM" for ESC control is based on the pulse length of the on time
 of the signal. The period between different signals, which in turn affects the duty cycle and frequency, does
-**not** affect the speed of the motor/ESC. Pulses range between 1000 us and 2000 us. The astute observer will
-notice that needing to have the capacity to max a max pulse of 2 means the upper frequency bounds is about 500 Hz.
-As PID loops in flight controllers (FCs) became more common, other control methods started popping up. OneShot
-and MultiShot are variants that basically divide everything by a factor, like 8, 10, etc. For example:
+**not** affect the speed of the motor/ESC. Pulses range between 1000 us and 2000 us. The maximum duty cycle
+allowed is 10%, so this limits the maximum frequency to 50 Hz, which is fine for receiving input from a human
+pilot. As PID loops in flight controllers (FCs) became more common, other control methods started popping up.
+OneShot and MultiShot are variants that basically divide everything by a factor, like 8, 10, etc. For example:
 pulses range from 100 us to 200 us, allowing a maximum frequency near 5 kHz. OneShot also dictates that
 values (pulses) are only sent when there is a new value to use from the PID loop. This is done so that a pulse
 doesn't start getting sent, only to have the PID loop calculate a new value just after the start of transmission. 
@@ -29,8 +29,8 @@ doesn't start getting sent, only to have the PID loop calculate a new value just
 The D in D Shot stands for digital. In comparision to analog methods that are sensitive to timing mismatches and
 electrical noise that could affect the pulse, digital methods are most robust. A D Shot packet has 16 bits.
 The first 11 bits are the throttle value (note 2<sup>11</sup>=2048 possible values), then there is 1 bit
-that is high if the ESC should send a telemetry packet. Then there is a 4 bit CRC. If when the ESC reads the
-D Shot packet, the CRC does not match the rest of the message, then the packet is discarded. In this way,
+that is high if the ESC should send a telemetry packet. Then there is a 4 bit CRC. If the ESC reads the
+D Shot packet annd the CRC does not match the rest of the message, then the packet is discarded. In this way,
 noise and errors cannot cause the ESC to run at a value not written by the controller.
 
 D Shot packet 1s and 0s are similar to the 1-wire protocol. Each bit has a on and off component. 1s are

@@ -78,9 +78,10 @@ is always sent after the fifth so that the timing between sender and receiver is
 | --- | --- |
 | 0x201-0x203 | ESC control messages from Pi to quad ESCs 1-3 |
 | 0x204 | Solenoid control messages from Pi |
+| 0x205 | Brick communication from Pi |
 | 0x206 | ESC control messages to an ESC not in the system |
 | 0x301-0x303 | ESC telemetry info from microcontrollers |
-
+| 0x305 | Brick data from the microcontrollers |
 
 ##### Common Issues
 * **No buffer space available** - 
@@ -88,3 +89,5 @@ is always sent after the fifth so that the timing between sender and receiver is
 References:
 * [CAN Bus page on Wikipedia](https://en.wikipedia.org/wiki/CAN_bus) 
 * [CAN Bus According to Pete - SparkFun](https://www.youtube.com/watch?v=YvsGuK9Up0E)
+* [Socket CAN library used on the PI](https://python-can.readthedocs.io/en/stable/interfaces/socketcan.html)
+* [Message class in Socket CAN](https://python-can.readthedocs.io/en/stable/message.html#can.Message)
