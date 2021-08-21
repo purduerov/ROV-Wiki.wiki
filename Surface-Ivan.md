@@ -1,6 +1,7 @@
 ## Table of contents
 * [Introduction](#introduction)
 * [Framework](#framework)
+    * [Structure](#structure)
     * [Data Flow](#data-flow)
 * [Creating a Telemetry Component](#creating-a-telemetry-component)
 * [Creating a Control Component](#creating-a-control-component)
@@ -22,12 +23,18 @@ The interface is built on Electron.js, so you will need [Node.js](https://nodejs
 
 You should now be able to control the ROV.
 
-#### Structure
+### Structure
 * Backend
     * ROS - Communication/Control with ROV
     * Electron.js - Communication with ROS and frontend
 * Frontend
     * React.js - Display and control components
+
+The file layout:
+* dist - output and asset files (what actually gets run by node.js)
+* electron - functions to communicate with ROS nodes (separate for style, so can be moved if needed)
+* ros - python scripts to communicate with ROV and back
+* src - UI components
 
 ### Data Flow
 The way Electron works is that it splits itself into two processes so neither bogs the other down (though in practice, you can still easily do that). The Main process handles all the backend and data flow stuff like IO while the Renderer process handles all of the component rendering and UI events. IPCMain and IPCRenderer are used for their respective processes to communicate between each other. For example, a button is clicked on UI. The button callback would then use IPCRenderer to communicate with the Main process that would handle any IO or subprocess calls. 
