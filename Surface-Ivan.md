@@ -52,6 +52,77 @@ The way Electron works is that it splits itself into two processes so neither bo
 ![Data Flow diagram](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/DataFlow.png)
 
 ## Creating a Telemetry Component
+### Creating the UI element
+Whatever component you're making, its UI element should always be stored under its own directory like `src/components/MyComponent`.
+
+Create a matching .tsx file (i.e. `src/components/MyComponent/MyComponent.tsx`) and paste in this boilerplate:
+```Typescript
+import * as React from 'react';
+import { ipcRenderer } from 'electron';
+import './MyComponent.scss';
+
+const MyComponent: React.FC = () => {
+        const [someData, setSomeData] = React.useState(0);        
+
+	ipcRenderer.on('someIPCChannel', (e, data: <dataTypeYoureExpecting>) => {
+		//Put data into my whatever
+                setSomeData(data);
+	});
+
+	return (
+		<div className="my-class-name">
+			<span>{someData}</span>        
+		</div>
+	)
+}
+
+export default MyComponent;
+```
+
+Do note that this example contains an import for a .scss file. It's like a .css file but better.
+
+For the net step, you'll need to integrate your Python ROS script to frontend through the Main process. Create a file under the `electron` and name it according to the ROS node you're calling (i.e. if the node is for gamepad control, name it `gamepadNode.ts` or something like that). Next, paste in this boilerplate into that file:
+
+```Typescript
+import path from 'path';
+import {spawn} from 'child_process';
+import {CHANNEL_NAME} from '../src/components/Log/channels';
+import msg, { LOG_ERROR, LOG_WARNING } from '../src/components/Log/LogItem';
+
+const someNode = async (win) => {
+    let listener = spawn('python3', ['-u', path.resolve(__dirname, '../ros/path/to/ros/script')]);
+
+    win.webContents.send(CHANNEL_NAME, msg(CHANNEL_NAME, 'Started node'));
+
+    listener.on('exit', code => { 
+        win.webContents.send(CHANNEL_NAME, msg(CHANNEL_NAME, 'Node exited', LOG_WARNING));
+    });
+
+    listener.stdout.on('data', data => {
+        try{
+            //An example of parsing an array of values like thruster output
+            let arr: Array<number> = JSON.parse(data.toString().split('\n')[0]);
+            win.webContents.send('channel_name', arr);
+        }catch(e){
+            
+        } 
+    });
+
+    listener.stderr.on('data', data => {
+        win.webContents.send(CHANNEL_NAME, msg(CHANNEL_NAME, `Error: ${data}`, LOG_ERROR));
+    });
+
+    win.on('close', _ => {
+        listener.kill('SIGINT');
+    })
+}
+
+export default someNode;
+```
+
+Note the `CHANNEL_NAME` and its uses are for logging things on frontend and can be completely omitted.
+
+Now simply add the async call to this function in `main.ts`. Follow similar implementations of other function in there as a guide.
 
 ## Creating a Control Component
 
