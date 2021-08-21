@@ -30,11 +30,22 @@ You should now be able to control the ROV.
 * Frontend
     * React.js - Display and control components
 
-The file layout:
-* dist - output and asset files (what actually gets run by node.js)
-* electron - functions to communicate with ROS nodes (separate for style, so can be moved if needed)
-* ros - python scripts to communicate with ROV and back
-* src - UI components
+The directory layout in `surface`:
+* `dist/` - output and asset files (what actually gets run by node.js)
+* `electron/` - functions to communicate with ROS nodes (separate for style, so can be moved if needed)
+* `ros/` - python scripts to communicate with ROV and back
+* `src/` - UI components
+
+#### electron
+This folder contains the "watcher" scripts for the Python ROS node files. These functions call the python files as a subprocess, so they're continuously run while the program is alive. They may contain sockets for communicating down to the Python script as ROS is iffy with stdin input, but regular stdout is used for capturing data like telemetry.
+
+#### ros
+This folder contains all the Python scripts mentioned above. You can run these completely decoupled from the interface as that acts as a sort of wrapper for these scripts. Some will have socket definitions for the mentioned communications from frontend. It's structured just like the backend ROS folder, so running `catkin_make` and `source devel/setup.bash` is required if you're running the scripts decoupled from the interface.
+
+#### src
+This folder is structured by components.
+
+At the root, you'll find the MainWindow .tsx file from which all components are added. You can find all the components in the `components` folder separated by their respective names. So, if you're looking for the Depth component, you'll find it under `src/components/Depth/`.
 
 ### Data Flow
 The way Electron works is that it splits itself into two processes so neither bogs the other down (though in practice, you can still easily do that). The Main process handles all the backend and data flow stuff like IO while the Renderer process handles all of the component rendering and UI events. IPCMain and IPCRenderer are used for their respective processes to communicate between each other. For example, a button is clicked on UI. The button callback would then use IPCRenderer to communicate with the Main process that would handle any IO or subprocess calls. 
