@@ -59,7 +59,7 @@ See the mux datasheet.
 * Pinout - The conversion to backplane ET60 connection was switch from right angle connectors to vertical connectors, and the pinout was not un-mirrored.
 * Pinout 2 - Several signals on the Quad ESC boards were left unrouted. 
 * ESC spacing - In V1, the Quad ESC boards were too close together and the middle one wouldn't fit if either of the end ones was plugged in.
-* GND current - In V1, routing of the CAN bus, 5V, and 3.3V rails cut the ground plane up. So all the return current from the ESCs went through a tiny sliver (enough for maybe a few amps).
+* GND current - In V2, routing of the CAN bus, 5V, and 3.3V rails cut the ground plane up. So all the return current from the ESCs went through a tiny sliver (enough for maybe a few amps).
 * Connector heights/facing - V1 used vertical connectors didn't fit with the ethernet switch right below.
 * Connector sizes - V2 used connectors and the initial eagle footprints had through holes too small to fit the connector pins, so the pins needed to be filed down.
 * Connector pinouts - Signals to connectors were not grouped adequately. Ex: there was a connector for 5V, not a connector with 5V, CAN, and GND for the logic tube.

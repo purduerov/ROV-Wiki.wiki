@@ -37,9 +37,9 @@ between classes to say hi or do work. Contact the current president or ROV Capta
 
 ### Server
 
-### Website
+### [Website](purdueieee.org)
 
-### Boiler books
+### [Boiler books](money.purdue.edu)
 
 ### Constitution
 
