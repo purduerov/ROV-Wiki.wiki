@@ -122,7 +122,7 @@ export default someNode;
 
 Note the `CHANNEL_NAME` and its uses are for logging things on frontend and can be completely omitted.
 
-Now simply add the async call to this function in `main.ts`. Follow similar implementations of other function in there as a guide.
+Now simply add the async call to this function in `main.ts`. Follow similar implementations of other function in there as a guide. Also any function calls with an await in front will execute synchronously even if the function definition is async.
 
 ## Creating a Control Component
 
