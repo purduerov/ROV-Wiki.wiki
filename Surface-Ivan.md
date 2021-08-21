@@ -30,7 +30,8 @@ You should now be able to control the ROV.
     * React.js - Display and control components
 
 ### Data Flow
-
+The way Electron works is that it splits itself into two processes so neither bogs the other down (though in practice, you can still easily do that). The Main process handles all the backend and data flow stuff like IO while the Renderer process handles all of the component rendering and UI events. IPCMain and IPCRenderer are used for their respective processes to communicate between each other. For example, a button is clicked on UI. The button callback would then use IPCRenderer to communicate with the Main process that would handle any IO or subprocess calls. 
+![Data Flow diagram](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/DataFlow.png)
 
 ## Creating a Telemetry Component
 
