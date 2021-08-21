@@ -1,20 +1,30 @@
 Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **ROV family lineage**, with links to most relevant pages.
 
-## X13: _ROV Triton_
+## X12/13: _ROV Triton_
 **2019-2021, Captain Grant Geyer**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/ROV%20X12_0005.png)
-[Qualifying Video](https://www.youtube.com/watch?v=LLdWLpjvKGs)  
-ROV _Triton_ remains under development, since the competition for which it was design was delayed a full year due to COVID. Thanks to that additional time for iterative improvement and the design's high performance ceiling, _Triton_ has the potential to be our best ROV since _PotaTOS_.
+[Tech Report](https://drive.google.com/file/d/1W_FMn_n1tF9T05M31V_EoTsM1ZK9Sfes/view?usp=sharing) |
+[Poster](https://drive.google.com/file/d/1XC5ghfV__JapR24hWjhovUAa4492QnaR/view?usp=sharing)
+[Spec Sheet](https://drive.google.com/file/d/1XC5ghfV__JapR24hWjhovUAa4492QnaR/view?usp=sharing) |
+[Qualifying Video](https://www.youtube.com/watch?v=LLdWLpjvKGs) |
+[Season Pictures](https://photos.app.goo.gl/PyHM6rtEUc1QjLhN8)  
+With nearly two years of development due to the coronavirus pandemic, ROV X12/13 _Triton_ became one of the most competent
+ROVs in recent team history. In a limited field of competitors at the World Championship, it achieved 4th place. Over the
+two year design cycle, experienced members on the team introduced many new innovations including: integrated thrusters ducts,
+nacelles, and shrouds; modular foam and ballast; quick sealing logic tube (actually); resin printed solenoid manifold; a
+single box for nearly all electronics (and showing that just a box can be used) providing ultimate accessibility, sealing,
+thermal properties; hot swappable ESCs and their controllers; ESC and power brick data (well nearly); higher current output;
+6 revolutionary low latency camera streams; a more robust ROS network; and a modular front end that exercised excellent
+control over the vehicle.
+  
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
 - Enclosures:  Power Box  |  Logic Tube  |  Solenoid Enclosure: G2, G3/VX | Secondary Camera Enclosures
 - Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Surface Scraper | Tape Measure Tool
 - [Frame](https://github.com/purduerov/ROV-Wiki/wiki/X12-Frame) | Foam | Customized Thrusters
 ### Electrical ([X12 Git](https://github.com/purduerov/X12-Super) | [X13 Git](https://github.com/purduerov/X13-Super))
-- [X12 SID](https://drive.google.com/file/d/1RsqTKRdgTUFQarcX1mFVg6cKXVH8lQmE/view?usp=sharing)
-- [X13 SID](https://app.diagrams.net/#G17_2jq4fHegklEKAir-AULm1paMONq0w1)
-- "X12" Stack: Bricks Boards | Power Distribution | Power Conversion | [Backplane](X12-Backplane) | QuadESCs | Pi Shield | Solenoid Board | Camera Boards
-- "X13" Stack: Bricks Boards | Power Distribution | Power Conversion | Backplane | ESC Adapter | ESC Controller | Pi Shield | Solenoid Boards | Camera Boards
+- ["X12" Stack](X12-Electronics-Stack): Bricks Boards | Power Distribution | Power Conversion | [Backplane](X12-Backplane) | [QuadESCs](X12-Quad-ESC) | Pi Shield | Solenoid Board | Camera Boards
+- ["X13" Stack](X13-Electronics-Stack): Bricks Boards | Power Distribution | Power Conversion | Backplane | ESC Adapter | ESC Controller | Pi Shield | Solenoid Boards | Camera Boards
 ### Software ([X12 Git](https://github.com/purduerov/X12-Core) | [X13 Git](https://github.com/purduerov/X13-Core))
 - ROS
 - Front End
@@ -30,7 +40,10 @@ ROV _Triton_ remains under development, since the competition for which it was d
 [Qualifying Video](https://www.youtube.com/watch?v=v-kfQgZYeDQ&t=146s) |
 [Season Pictures](https://drive.google.com/drive/folders/19eC-axvuhQY5E2BVIHMtJZG3kDjlYuen)
 
-ROV _Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, ROS, and pneumatics resulted in a plethora of integration issues that reduced available testing time. The ambitious Delta Power Tube was overly complex and demanded onerously tight electrical-mechanical integration for little benefit. Ultimately, X11 was operable for about 30 seconds during competition due to electrical issues and flooding of the Logic Tube.
+ROV _Remora_ was a vehicle stiffled by ambition. Simultaneous changes to CAN, ROS, and pneumatics resulted in a plethora
+of integration issues that reduced available testing time. The ambitious Delta Power Tube was overly complex and demanded
+onerously tight electrical-mechanical integration for little benefit. Ultimately, X11 was operable for about 30 seconds
+during competition due to electrical issues and flooding of the Logic Tube.
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcZzK2kk3MKMOl61Z4CNOkAogHeBois9aexsMylX4aW39e#/home))
 - Enclosures:  [Delta Power Tube](wiki/X11-Delta-Power-Tube)  |  Logic Tube  |  Solenoid Enclosure G1 | Secondary Camera Enclosures

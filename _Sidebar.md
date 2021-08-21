@@ -9,9 +9,6 @@ Frames
 Other
 
 ## [Electrical](Electrical)
-SIDs
-
-PCBs
 
 ## Software
 ROS
@@ -21,7 +18,7 @@ ROS
 
 [IEEE](IEEE-structure)
 
-MATE
+[MATE](MATE)
 
 [Acronyms](acronyms)
 
