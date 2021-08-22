@@ -125,5 +125,32 @@ Note the `CHANNEL_NAME` and its uses are for logging things on frontend and can 
 Now simply add the async call to this function in `main.ts`. Follow similar implementations of other function in there as a guide. Also any function calls with an await in front will execute synchronously even if the function definition is async.
 
 ## Creating a Control Component
+For the most part, the steps are going to be the same as for the Telemetry component except for the addition of UI event capture and sockets for downstream communication in the Main process functions.
+
+Say you have a slider that updates some value on the ROV like thruster power, in the renderer component, you would add:
+```Typescript
+<Slider
+    value = {value}
+    callback = {(val) => {
+        setValue(val);
+        ipcRenderer.send('someChannel', val);
+    }}
+/>
+``` 
+Then, you would add a corresponding IPCMain on response in your Main script like so:
+```Typescript
+    let sock = net.connect(portNumber, undefined, () => {
+        win.webContents.send(CHANNEL_NAME, msg(CHANNEL_NAME, 'Socket connected', LOG_SUCCESS));
+    });
+
+    ipcMain.on('someChannel', (e, data: number,) => {
+        sock.write(`${data}`);
+    })
+
+    sock.on('error', _ => win.webContents.send(CHANNEL_NAME, msg(CHANNEL_NAME, 'Socket error!', LOG_ERROR)));
+
+    win.on('close', sock.end);
+```
+Again, the CHANNEL_NAME related additions are optional and are for logging purposes only.
 
 ## Troubleshooting
