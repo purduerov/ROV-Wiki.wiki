@@ -193,3 +193,5 @@ class SocketManager:
 
 The `SOME_VAR_YOURE_CHANGING` is written like a constant, but like I said, this part was very much stop-gapped into the project, so please fix this up.
 ## Troubleshooting
+### Logger says everything is connected, but the ROV is not responding
+Make sure that you're on the same network as the ROV and that the IP being set in setIP.ts file matches where the logic PI is located. Also flick one of the gamepad joysticks to make sure the socket is connected (the node reports to frontend as connected only when it receives that the gamepad has done something)
