@@ -1,4 +1,4 @@
-# X13 Electronics Stack
+# X__ Electronics Stack
 ### aka v2 stack of _Triton_.
 
 [SID](https://app.diagrams.net/#G17_2jq4fHegklEKAir-AULm1paMONq0w1)
@@ -58,5 +58,34 @@ borescope cameras. The cameras proved mostly reliable and the USB signal was fin
 streaming full 1080p streams, bandwidth limitations of the Pi and Tether ethernet cable were
 encountered resulting in some streams droppping. 
 
+## Tech Report
+ROV Triton’s electronics iterated upon the electronics designed for the 2020 competition, but with
+improvements to modularity, accessibility, reliability and power delivery. The ROV control starts
+with the surface base station which includes the pilot’s computer, monitor, and gamepad. An
+Ethernet cable and the 48-V power supply comprise the electrical connection in the tether. Both
+cables plug into the rear of the Power Box. A Category 6 Ethernet cable is used to provide noise
+immunity alongside high data through for low latency and six camera streams. 48 V is delivered to
+the power box using two 2.05-mm diameter marine-grade wires with an in-line 30-A fuse.
+
+The electronics are housed in two separate enclosures. The Raspberry Pi, Pi Shield, and Pi Camera are
+in the Logic Tube and the remaining PCBs in the Power Box: two Power Bricks Boards, the Distribution
+Board, the Power Conversion Board, the Backplane Board, the Solenoid Board, three ESC Controller Boards,
+three ESC Adapter Boards, and a five-port Ethernet switch. This division provides noise isolation and greater
+accessibility for the Pi-related electronics. The boards in the Power Box are split into two vertical stacks
+to provide modularity and access to the most frequently removed boards. The Power Brick Boards produce
+a nominal 12 V for thrusters and solenoids, and the Power Conversion board produces both 5 V and 3.3
+V for logic electronics. The power and signals from these boards are routed through the Distribution Board to the Backplane, which interface to the remaining PCBs:
+ESC Controller, ESC Adapter, and Solenoid. The Backplane also routes the signals to the appropriate
+panel jacks on the Power Box to connect to other enclosures.
+
+The Ethernet cable goes directly to an onboard Ethernet switch then connects to the primary
+Raspberry Pi for control and sensor and the secondary Raspberry Pi for additional camera feeds. Both
+are supplied with 5 V produced by the Power Conversion board. The Pi Shield also communicates
+with the ESC Controller Boards and Solenoid Board with the reliable Controller Area Network
+(CAN) bus. All printed circuit boards were designed and populated in house by the Proven Robotics
+Electrical Department using EAGLE excluding the Raspberry Pi, ESCs, solenoid latches, borescopes,
+and Ethernet switch.
+
 # Pictures:
 ![]()
+

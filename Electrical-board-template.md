@@ -7,11 +7,11 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 | Predecessors | {} |
 | Success?  | {} |
 
+[Architecture Link](X__-Electronics-Stack)  
 [SID Link]()  
-[REPO Link](https://github.com/purduerov/X)
+[REPO Link](https://github.com/purduerov/X__-__)
 
 #### What purpose does this board serve?
-
 
 #### To what boards (or enclosures etc) does it connect?
 
@@ -25,7 +25,7 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 
 #### What is the throughput of your board (power, data/speeds, etc)?
 
-#### Why did you pick certain components for your board? (If you don’t know the answer/were told, now is a great time to ask)
+#### Why did you pick certain components for your board? (If you don't know the answer/were told, now is a great time to ask)
 
 #### What issues did you have with your board (in both design and assembly)
 
@@ -36,6 +36,8 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 #### What errors/mistakes were made?
 
 #### If you had to do it over again, what might you change?
+
+#### Calculations
 
 #### Links
 Any addition links if relevant

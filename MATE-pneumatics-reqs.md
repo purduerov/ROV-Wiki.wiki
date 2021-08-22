@@ -1,6 +1,6 @@
 # MATE Pneumatics Requirements
 
-_Part of (insert link here GREG)_.
+_Part of [MATE](Mate)_.
 
 MATE has specific requirements for a team to correctly and safely operate a
 compressed air system at competition. Most relevant are rules FLUID-009
