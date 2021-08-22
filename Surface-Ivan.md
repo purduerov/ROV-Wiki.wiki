@@ -153,4 +153,43 @@ Then, you would add a corresponding IPCMain on response in your Main script like
 ```
 Again, the CHANNEL_NAME related additions are optional and are for logging purposes only.
 
+The final step you would need to do is to add the socket listener in the Python script of whatever ROS node you're working with. I would highly recommend someone rewrite this part, but for the time being, there is a SocketManager class that I made as a stop-gap. Either way, here's what you would add to your Python ROS node script:
+```Python
+class SocketManager:
+    def __init__(self):
+        self.running = True
+        self.sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        self.sock.bind(('127.0.0.1', somePort))
+        self.sock.listen(5)
+        self.sock.settimeout(1)
+        self.connected = False
+
+        self.thread = threading.Thread(target=self.run)
+        self.thread.start()
+
+    def shutdown(self):
+        self.running = False
+        self.sock.close()
+        self.thread.join()
+
+    def run(self):
+        global SOME_VAR_YOURE_CHANGING
+
+        while not self.connected and self.running:
+            try:
+                conn, addr = self.sock.accept()
+                self.connected = True
+            except:
+                pass
+        while self.running:
+            try:
+                data = conn.recv(1024)
+            except:
+                pass
+            if data:
+                decoded = data.decode()
+                SOME_VAR_YOURE_CHANGING = decoded
+```
+
+The `SOME_VAR_YOURE_CHANGING` is written like a constant, but like I said, this part was very much stop-gapped into the project, so please fix this up.
 ## Troubleshooting
