@@ -2,9 +2,9 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 
 |  |  PCB Summary |
 | ------------- | ------------- |
-| Vehicle  | {X13, ROV _Triton_, with link} |
-| Contributors | {Grant Geyer |
-| Predecessors | {X12 Quad-ESC |
+| Vehicle  | X13, ROV _Triton_, with link |
+| Contributors | Grant Geyer |
+| Predecessors | X12 Quad-ESC |
 | Success?  | Yes, with flaws |
 
 [Architecture Link](X13-Electronics-Stack)  

@@ -19,11 +19,10 @@
 * Soldering
 * Desoldering, flywiring, etc
 * Prototyping
-* Communication Protocols: CAN, I2C, SPI, UART, USB, Ethernet
-* Purdue Senior Design
+* [Communication Protocols](electrical-comm): CAN, I2C, SPI, UART, USB, Ethernet
+* [Purdue Digital Systems Senior Design (477)](https://engineering.purdue.edu/ece477/Course/Lectures/lectures.html)
 * EEV Blog and EEV Blog Forums
 * ESC programming
-* [Communication Protocols](electrical-comm)
 
 ## Software
 * Git

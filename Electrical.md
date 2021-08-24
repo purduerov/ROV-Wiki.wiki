@@ -12,3 +12,5 @@ PCBs
 Embedded
 
 [Training](Training)
+
+[Wiki page template for boards](Electrical-board-template)

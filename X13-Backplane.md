@@ -2,10 +2,10 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 
 |  |  PCB Summary |
 | ------------- | ------------- |
-| Vehicle  | {X13, ROV _Triton_, with link} |
+| Vehicle  | X13, ROV _Triton_ |
 | Contributors | Kaitlyn Yu |
 | Predecessors | X12-Backplane |
-| Success?  | {} |
+| Success?  | Yes, with minor room for improvements |
 
 [Architecture Link](X13-Electronics-Stack)   
 [SID Link](https://app.diagrams.net/#G17_2jq4fHegklEKAir-AULm1paMONq0w1)  

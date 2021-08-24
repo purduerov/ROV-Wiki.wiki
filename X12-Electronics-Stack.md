@@ -1,8 +1,8 @@
 # X12 Electronics Stack
 ### aka v1 stack of _Triton_.
 
-[SID](https://drive.google.com/file/d/1RsqTKRdgTUFQarcX1mFVg6cKXVH8lQmE/view?usp=sharing)
-[Git Repo](https://github.com/purduerov/X12-Super)
+[SID](https://drive.google.com/file/d/1RsqTKRdgTUFQarcX1mFVg6cKXVH8lQmE/view?usp=sharing)  
+[Git Repo](https://github.com/purduerov/X12-Super)  
 [Embedded Repo](https://github.com/purduerov/X12_Embedded)
 
 |   | Architecture Overview |
@@ -10,7 +10,7 @@
 | Vehicle  | X12, ROV _Triton_ |
 | Leads | Jacob Bobson, Cynthia Zatlokowicz |
 | Heads | Ryan Pearson (Power) |
-| Predecessors | [X11, ROV _Remora_ Stack]()  |
+| Predecessors | [X11, ROV _Remora_ Stack](X11-Electronics-Stack)  |
 | Successors | [X13, ROV _Triton_ Stack v2](X13-Electronics-Stack) |
 | Success?  | Yes, but with flaws |
 

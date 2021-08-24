@@ -1,8 +1,10 @@
-# X__ Electronics Stack
+# X13 Electronics Stack
 ### aka v2 stack of _Triton_.
 
-[SID](https://app.diagrams.net/#G17_2jq4fHegklEKAir-AULm1paMONq0w1)
-[Git Repo](https://github.com/purduerov/X13-Super)
+_Part of [Electrical](Electrical)_
+
+[SID](https://app.diagrams.net/#G17_2jq4fHegklEKAir-AULm1paMONq0w1)  
+[Git Repo](https://github.com/purduerov/X13-Super)  
 [Embedded Repo](https://github.com/purduerov/X13_Embedded)
 
 |   | Architecture Overview |
@@ -10,19 +12,19 @@
 | Vehicle  | X13, ROV _Triton_ |
 | Leads | Grant Geyer, Scott Hotchkiss |
 | Heads | Read Hedl (Power), Katherine Sandys (Logic), Conner Swift (Embedded), Ryan Pearson (fall before graduating) |
-| Predecessors | [X12, ROV _Triton_ Stack v1](X12-Electronics-Stack)  |
+| Predecessors | [X12, ROV _Triton_ Stack v1](X12-Electronics-Stack) |
 | Successors | TBD |
 | Success?  | Yes, but with minor flaws |
 
 Boards:
-* 2 x Bricks Boards
-* Power Distribution
-* Power Conversion
+* 2 x [Bricks Boards](X13-Bricks-Board)
+* [Power Distribution](X13-Distribution)
+* [Power Conversion](X13-Conversion)
 * [Backplane](X13-Backplane)
 * 3 x [QuadESC Controllers](X13-Quad-ESC-Controller)
 * 3 x [QuadESC Adapters](X13-Quad-ESC-Adapter)
 * Pi Shield
-* Solenoid Board
+* [Solenoid Board](X13-Solenoid)
 * Camera Boards
 
 ### Summary
@@ -56,7 +58,7 @@ The team briefly pursed using a Nano Pi Neo Core to stream several USB borescope
 was damaged. Eventually, a second raspberry pi was adding to the power box to stream 4 Teslong USB
 borescope cameras. The cameras proved mostly reliable and the USB signal was fine. With all four
 streaming full 1080p streams, bandwidth limitations of the Pi and Tether ethernet cable were
-encountered resulting in some streams droppping. 
+encountered resulting in some streams dropping. 
 
 ## Tech Report
 ROV Triton’s electronics iterated upon the electronics designed for the 2020 competition, but with

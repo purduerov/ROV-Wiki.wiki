@@ -2,7 +2,7 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 
 |  |  PCB Summary |
 | ------------- | ------------- |
-| Vehicle  | {X13, ROV , with link} |
+| Vehicle  | X13, ROV _Triton_ |
 | Contributors | Bryce Sasser |
 | Predecessors | X12-Power-Conversion |
 | Success?  | Yes, after several revisions |
@@ -12,7 +12,7 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 [REPO Link](https://github.com/purduerov/X13-Power-Conversion)
 
 #### What purpose does this board serve?
-The board converts power from the ~~+48V~~ 12V input to +5V and +3.3V.
+The board converts power from the ~~+48V~~ +12V input to +5V and +3.3V.
 
 #### To what boards (or enclosures etc) does it connect?
 The board input comes from the distribution board and the output is sent back to the distribution board.

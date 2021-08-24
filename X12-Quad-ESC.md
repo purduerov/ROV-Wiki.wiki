@@ -2,10 +2,10 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 
 |  |  PCB Summary |
 | ------------- | ------------- |
-| Vehicle  | {X12, ROV _Triton_, with link} |
-| Contributors | {Jacob Bobson, Grant Geyer} |
-| Predecessors | {X11 Quad ESC} |
-| Success?  | {Yes, with flaws} |
+| Vehicle  | X12, ROV _Triton_ |
+| Contributors | Jacob Bobson, Grant Geyer |
+| Predecessors | X11 Quad ESC |
+| Success?  | Yes, with flaws |
 
 [SID Link](https://drive.google.com/file/d/1RsqTKRdgTUFQarcX1mFVg6cKXVH8lQmE/view?usp=sharing)  
 [REPO Link](https://github.com/purduerov/X)

@@ -2,7 +2,7 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 
 |  |  PCB Summary |
 | ------------- | ------------- |
-| Vehicle  | {X13, ROV _Triton_, with link} |
+| Vehicle  | X13, ROV _Triton_ |
 | Contributors | Sam Kovnar |
 | Predecessors | X12-Distribution |
 | Success?  | Yes |
@@ -134,11 +134,10 @@ Tether input 15 A * 3 pins = 45A which is well over the 30A needed.
 Distribution to bricks (can just link the bricks doc since the calculation is there)
 Samtec [MPPT](https://www.google.com/url?q=https://suddendocs.samtec.com/testreports/277524_power-test-report_rev_1_pwr.pdf&sa=D&source=editors&ust=1629593944551000&usg=AOvVaw2psHVQWf1ar6-1RD0r6VFV)
 - Distribution to backplane, see page 19
-[Powerbox Connector Sheet](https://docs.google.com/spreadsheets/d/1yrc2tERHxEpm19GMUiI0XrNUwxVkXjwrDPwU8flUj2w/edit#gid=0)
 
 
 #### Links
-Any addition links if relevant
+- [Powerbox Connector Sheet](https://docs.google.com/spreadsheets/d/1yrc2tERHxEpm19GMUiI0XrNUwxVkXjwrDPwU8flUj2w/edit#gid=0)
 
 #### Side Notes
 - Any fun side details

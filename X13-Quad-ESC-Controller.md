@@ -2,7 +2,7 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 
 |  |  PCB Summary |
 | ------------- | ------------- |
-| Vehicle  | {X13, ROV _Triton_ , with link} |
+| Vehicle  | X13, ROV _Triton_ |
 | Contributors | Rachel Livesay |
 | Predecessors | X12 Quad ESC |
 | Success?  | Yes, with minor finals |
@@ -47,6 +47,7 @@ without needing to open up X13. There's also the addition of an ID Resistor, whi
 swappable from ESC to ESC, so there's no need to have any certain ordering in the connection of the
 copies of the boards to the backplane.
 
+#### Why did you pick certain components for your board? (If you don't know the answer/were told, now is a great time to ask)
 Component choice is virtually unchanged from last year, aside from the removal of a SN74CBTLV3257PWR
 Multiplexer, which was used to mux the programming signals and deemed unnecessary for this year.
 The [STM micro](https://www.digikey.com/en/products/detail/stmicroelectronics/STM32F042K6T6/4815294)
@@ -60,8 +61,6 @@ a reset switch on the board that's really fun to click. :)
 #### What reference materials did you use for circuits? (Provide links to these)
 
 #### What is the throughput of your board (power, data/speeds, etc)?
-
-#### Why did you pick certain components for your board? (If you don't know the answer/were told, now is a great time to ask)
 
 #### What issues did you have with your board (in both design and assembly)
 
@@ -83,7 +82,7 @@ that the logic low didn't always reach 0V, so a op amp as a comparator was added
 though UART data was read fine without it.
 
 In the future, a 12V to 3.3V converter could be added so as to not need two separate power supplies
-to power the controller and the ESC. The 12V would most likely be filtered down through a Murata 3
+to power the controller and the ESC in isolation. The 12V would most likely be filtered down through a Murata 3
 pin DC-DC converter (which is already in the X13 Parts Library repository).
 
 The solder mask was accidentally extended over the pins on the connector, which made it a little

@@ -2,7 +2,7 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 
 |  |  PCB Summary |
 | ------------- | ------------- |
-| Vehicle  | {X13, ROV _Triton_, with link} |
+| Vehicle  | X13, ROV _Triton_ |
 | Contributors | Erin Park |
 | Predecessors | X12-Bricks |
 | Success?  | Yes, with minor flaws |
