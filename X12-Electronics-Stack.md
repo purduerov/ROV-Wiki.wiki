@@ -1,6 +1,8 @@
 # X12 Electronics Stack
 ### aka v1 stack of _Triton_.
 
+_Part of [Electrical](Electrical)._
+
 [SID](https://drive.google.com/file/d/1RsqTKRdgTUFQarcX1mFVg6cKXVH8lQmE/view?usp=sharing)  
 [Git Repo](https://github.com/purduerov/X12-Super)  
 [Embedded Repo](https://github.com/purduerov/X12_Embedded)

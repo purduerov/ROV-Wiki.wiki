@@ -22,10 +22,14 @@
 * [Communication Protocols](electrical-comm): CAN, I2C, SPI, UART, USB, Ethernet
 * [Purdue Digital Systems Senior Design (477)](https://engineering.purdue.edu/ece477/Course/Lectures/lectures.html)
 * EEV Blog and EEV Blog Forums
-* ESC programming
+* [ESC programming](electrical-esc-programming)
 
 ## Software
 * Git
 * Linux/bash
 * ROS
-* FFMPEG and FFServer
+* [FFMPEG and FFServer](FFmpeg-and-server)
+
+## Other
+* [MATE Pneumatics Requirements](MATE-pneumatics-reqs)
+* [Acronyms](acronyms)
