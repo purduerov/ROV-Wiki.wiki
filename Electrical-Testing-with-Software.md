@@ -9,7 +9,7 @@ isolation with more standalone scripts won't be covered here.
 
 
 
-####Setup:
+#### Setup:
 1. Power the router (plug the wall adapter into an output and the barrel jack into the router) and
 turn it on. It will take some time to boot
 2. Connect the ROV's tether or a ethernet cable directly from the Raspberry Pi to the router
@@ -35,6 +35,12 @@ needing to edit them, you can do so with `nano` or `vim`.
 
 ##### Testing Cameras
 In ROV _Triton's_ architecture, cameras are set to stream by default through ffmpeg and ffserver.
-When on the same network, navigate to <192.168.1.3:8090/status> to see the ffserver status page.
-From there you can navigate the streams (the address of which escapes me right now).
- 
+When on the same network, navigate to [192.168.1.3:8090/status](192.168.1.3:8090/status) to see the ffserver status page.
+From there you can navigate the streams (the address of which escapes me right now). These addresses
+are set in the `ffserver.conf` file and can be changed.
+
+
+##### Seeing Router Connections
+Go to [192.168.1.1](192.168.1.1) (the IP address of the router) and login (with the router username
+and password given to you by your best friend from the software team (BFFST)). From their if you
+click connected devices or connections, you can see what is connected to the router.
