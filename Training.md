@@ -21,8 +21,9 @@
 * Prototyping
 * [Communication Protocols](electrical-comm): CAN, I2C, SPI, UART, USB, Ethernet
 * [Purdue Digital Systems Senior Design (477)](https://engineering.purdue.edu/ece477/Course/Lectures/lectures.html)
-* EEV Blog and EEV Blog Forums
+* [EEV Blog](https://www.eevblog.com/) [Youtube Page](https://www.youtube.com/user/eevblog) and [EEV Blog Forums](https://www.eevblog.com/forum/)
 * [ESC programming](electrical-esc-programming)
+* [Testing with Software](Electrical-Testing-with-Software)
 
 ## Software
 * Git
