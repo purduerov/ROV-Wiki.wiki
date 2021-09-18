@@ -37,7 +37,7 @@ IMAGE OF PCB, potentially including its place on the relevant ROV
 * Tldr can be as big as u want as long as it doesn't collide with anything else, communicate with electrical lead and distribution 
 
 #### What reference materials did you use for circuits? (Provide links to these)
-* Bricks Datasheet (link above)
+* Bricks Datasheet (link below)
 
 #### What is the throughput of your board (power, data/speeds, etc)?
 * Max output: 12v 50 Amps per board (100A total)
