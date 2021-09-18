@@ -23,7 +23,7 @@ control over the vehicle.
 - Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Pin "Yeeter"  |  Bottom Scraper  |  Surface Scraper | Tape Measure Tool
 - [Frame](https://github.com/purduerov/ROV-Wiki/wiki/X12-Frame) | Foam | Customized Thrusters
 ### Electrical ([X12 Git](https://github.com/purduerov/X12-Super) | [X13 Git](https://github.com/purduerov/X13-Super))
-- ["X12" Stack](X12-Electronics-Stack): Bricks Boards | Power Distribution | Power Conversion | [Backplane](X12-Backplane) | [QuadESCs](X12-Quad-ESC) | Pi Shield | Solenoid Board | Camera Boards
+- ["X12" Stack](X12-Electronics-Stack): [Bricks Boards](X12-Bricks-board) | Power Distribution | Power Conversion | [Backplane](X12-Backplane) | [QuadESCs](X12-Quad-ESC) | Pi Shield | [Solenoid Board](X12-Solenoid-board) | Camera Boards
 - ["X13" Stack](X13-Electronics-Stack): [Bricks Boards](X13-Bricks-Board) | [Power Distribution](X13-Distribution) | [Power Conversion](X13-Conversion) | [Backplane](X13-Backplane) | [Quad ESC Controller](X13-Quad-ESC-Controller) | [Quad ESC Adapter](X13-Quad-ESC-Adapter) | Pi Shield | [Solenoid Boards](X13-Solenoid) | Camera Boards
 ### Software ([X12 Git](https://github.com/purduerov/X12-Core) | [X13 Git](https://github.com/purduerov/X13-Core))
 - ROS
