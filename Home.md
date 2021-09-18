@@ -15,7 +15,7 @@ nacelles, and shrouds; modular foam and ballast; quick sealing logic tube (actua
 single box for nearly all electronics (and showing that just a box can be used) providing ultimate accessibility, sealing,
 thermal properties; hot swappable ESCs and their controllers; ESC and power brick data (well nearly); higher current output;
 6 revolutionary low latency camera streams; a more robust ROS network; and a modular front end that exercised excellent
-control over the vehicle.
+control over the vehicle. It placed 4th at competition with a limited number of competitors in the in-person field.
   
 
 ### Mechanical ([GrabCAD](https://workbench.grabcad.com/workbench/projects/gcFKjRPlM0EPYrBy3In6kCWJgmZS0Ekk5hNGZ4AJ1iY7nG#/home))
