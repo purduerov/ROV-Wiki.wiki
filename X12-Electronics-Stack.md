@@ -17,13 +17,13 @@ _Part of [Electrical](Electrical)._
 | Success?  | Yes, but with flaws |
 
 Boards:
-* 2 x Bricks Boards
+* 2 x [Bricks Boards](X12-Bricks-board)
 * Power Distribution
 * Power Conversion
 * [Backplane](X12-Backplane)
 * 3 x [QuadESCs](X12-Quad-ESC)
 * Pi Shield
-* Solenoid Board
+* [Solenoid Board](X12-Solenoid-board)
 * Camera Boards
 
 ### Summary
