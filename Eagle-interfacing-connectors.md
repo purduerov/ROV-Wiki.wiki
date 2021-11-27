@@ -26,7 +26,7 @@ sides depending on the board. The original design has two block that look like t
 are the pins using the default "P$..." name, which is extra long and hard to read on a schematic,
 it gives me no indication of what signal must connect where. It also happens to be missing the
 ">NAME" label. Let's change that to have the signals we need: 12V, GND, 3.3V, CAN_H/L,
-Resistor ID, SWDIO, SWCLK, and N_RST.
+and programming select.
 
 []()
 []()
@@ -40,7 +40,7 @@ might flip the pinout. You should already have the footprint whichever connector
 in the library. If you're been using the pinswap feature, I recommend you disable it by setting
 all pinswaps to 0. Copy the footprints around and position them as they should be on the board.
 You may want to rename all the pins to the signals they connect to (12V@1, 12V@2, etc...) or you
-can just name them 1, 2, 3, etc. I'll do the later. At this is done, you should draw an outline
+can just name them 1, 2, 3, etc. I'll do the latter. At this is done, you should draw an outline
 of the smaller board on the tDocu (51) or bDocu (52) layers. This does two things. First, it makes
 it clear if the connectors are positioned properly on the smaller board. Second, it makes sure that
 the other board doesn't put it somewhere where it collides with other things (walls, boards, etc).
