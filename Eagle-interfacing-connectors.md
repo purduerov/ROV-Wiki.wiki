@@ -25,7 +25,7 @@ Something like power on top, ground on bottom, in on left, and out on right. Or 
 sides depending on the board. The original design has two block that look like this. Not only
 are the pins using the default "P$..." name, which is extra long and hard to read on a schematic,
 it gives me no indication of what signal must connect where. It also happens to be missing the
-">NAME" lbale. Let's change that to have the signals we need: 12V, GND, 3.3V, CAN_H/L,
+">NAME" label. Let's change that to have the signals we need: 12V, GND, 3.3V, CAN_H/L,
 Resistor ID, SWDIO, SWCLK, and N_RST.
 
 []()
