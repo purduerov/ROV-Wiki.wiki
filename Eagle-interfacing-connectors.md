@@ -36,7 +36,7 @@ I recommend you disable it by setting all pinswaps to 0.
 * Place pins in a reasonable layout
 * No pinswap!
 
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/orig_sym.png | height = 400px)
+<img src="https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/orig_sym.png" height="400" />
 _Original Symbol_
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/new_sym.png | height = 400px)
 _Improved Symbol_
