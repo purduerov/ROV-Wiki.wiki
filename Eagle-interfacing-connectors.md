@@ -85,9 +85,15 @@ signal, this part should be easy. If not, you just need to give it some thought 
 consistently for both).
 
 
-<img src="https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/orig_device.png" height="400" />  
+<img src="https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/orig_device.png" height="400" />
+
+
 _Orignal Device_
-<img src="https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/new_device.png" height="400" />  
+
+
+<img src="https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/new_device.png" height="400" />
+
+
 _Updated Device_
 
 
