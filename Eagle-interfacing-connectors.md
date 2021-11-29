@@ -5,9 +5,9 @@ _Part of [Eagle Training](Eagle-training)._
 [Video](https://youtu.be/rLxgROf5Ab8)
 
 **Table of Contents:**
-* [Part Library - Symbol](#part-library-symbol)
-* [Part Library - Footprint](#part-library-symbol)
-* [Part Library - Device](#part-library-symbol)
+* [Part Library - Symbol](#part-library---symbol)
+* [Part Library - Footprint](#part-library---symbol)
+* [Part Library - Device](#part-library---symbol)
 * [Conclusion](#conclusion)
 
 Making connectors that interface between multiple boards is a critical thing to get
