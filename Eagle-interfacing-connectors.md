@@ -30,7 +30,7 @@ and I can point out what not to do and what to do.
 
 First: There are the signals. Group them logically/sensibly like you would for an IC.
 Something like power on top, ground on bottom, in on left, and out on right. Or I/O on both
-sides depending on the board. The original design has two block that look like this. Not only
+sides depending on the board. The original design has two blocks that look like this. Not only
 are the pins using the default "P$..." name, which is extra long and hard to read on a schematic,
 it gives me no indication of what signal must connect where. Let's change that to have the signals
 we need: 12V, GND, 3.3V, CAN_H/L, and programming select. If you're been using the pinswap feature,
