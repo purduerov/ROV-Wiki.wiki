@@ -4,6 +4,12 @@ _Part of [Eagle Training](Eagle-training)._
 
 [Video](https://youtu.be/rLxgROf5Ab8)
 
+**Table of Contents:**
+* [Part Library - Symbol](#part-library-symbol)
+* [Part Library - Footprint](#part-library-symbol)
+* [Part Library - Device](#part-library-symbol)
+* [Conclusion](#conclusion)
+
 Making connectors that interface between multiple boards is a critical thing to get
 right whenever there is a design with multiple boards. Any number of things can go
 wrong: the spacing between connectors could be different and the boards can plug in, 
@@ -20,7 +26,7 @@ In this tutorial, I will use the example of the X12 QuadESC to Backplane connect
 IMO, this was lacking in several aspect, so there's lot of learning examples,
 and I can point out what not to do and what to do.
 
-#### Part Library - Symbol  
+### Part Library - Symbol  
 
 First: There are the signals. Group them logically/sensibly like you would for an IC.
 Something like power on top, ground on bottom, in on left, and out on right. Or I/O on both
@@ -44,7 +50,7 @@ _Improved Symbol_
 Ahhh. That's better.
 
 
-#### Part Library - Footprint
+### Part Library - Footprint
 
 Next up is the footprint. Boards that stack on top of each other are much each because the
 pinout doesn't need to mirror. Boards that are coplanar and connect via right angle connectors
@@ -75,7 +81,7 @@ or vice versa so that the board it connects to has it on the right layers.
 * Duplicate and switch everything to top/bottom _once the footprint for one is fully complete_.
 
 
-#### Part Library - Device
+### Part Library - Device
 
 Now onto the last step. Make a new device and add the symbol you make in the first part. You can either
 make two devices, or make one device and have variants for the two boards (ESC and BKP in this case);
@@ -96,6 +102,8 @@ _Orignal Device_
 
 _Updated Device_
 
+
+### Conclusion
 
 If you're adding step files for Mechanical CAD models, now is a great time to add them.
 
