@@ -44,7 +44,7 @@ I recommend you disable it by setting all pinswaps to 0.
 
 <img src="https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/orig_sym.png" height="400" />
 <img src="https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/new_sym.png" height="400" /><br>
-_Original Symbol (left) and Improved Symbol (right)_
+_Original Symbol (left) and Improved Symbol (right)._
 
 Ahhh. That's better.
 
