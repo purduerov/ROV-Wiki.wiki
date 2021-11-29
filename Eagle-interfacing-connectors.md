@@ -36,8 +36,10 @@ I recommend you disable it by setting all pinswaps to 0.
 * Place pins in a reasonable layout
 * No pinswap!
 
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/orig_sym.png)
-![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/new_sym.png)
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/orig_sym.png | height = 400px)
+_Original Symbol_
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/new_sym.png | height = 400px)
+_Improved Symbol_
 
 Ahhh. That's better.
 
@@ -57,7 +59,9 @@ This actually happened on the first order of this backplane. It's also good to p
 t/bKeepout layers (39 & 40) to signify which side of the board the connector will be on.
 
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/orig_footprint.png)
+_Original Footprint_
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/new_footprint.png)
+_Updated Footprint_
 
 When you are satisfied with the footprint, go to the table of contents and duplicate the footprint.
 Now change things from the top layer (tDocu, tKeepout, etc) to the bottom layer (bDocu, bKeepout, etc)
@@ -82,7 +86,9 @@ consistently for both).
 
 
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/orig_device.png)
+_Orignal Device_
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/new_device.png)
+_Updated Device_
 
 
 If you're adding step files for Mechanical CAD models, now is a great time to add them.
@@ -91,4 +97,6 @@ You're all set! Just add it to Eagle, connect the signals, and rest with piece o
 connect properly. 
 
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/x12-backplane-orig-parts.png)
+_Original Board_
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Training/Electrical/Eagle-interfacing-connectors/x12-backplane-new-parts.png)
+_Board with updated part showing the issue of boards overlapping_
