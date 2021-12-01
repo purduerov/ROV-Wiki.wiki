@@ -60,3 +60,4 @@ powerful, namely an STM32F0 like we use.
 * [Another post on protocols](https://robu.in/what-is-oneshot-and-multishot-in-esc-difference-between-oneshot-and-multishot-esc-esc-calibration-protocol/)
 * [Ardupilot page](https://ardupilot.org/copter/docs/common-brushless-escs.html)
 * [Blog post with timings on DShot](http://reefwingrobotics.blogspot.com/2020/05/arduino-esc-tester-adding-dshot.html)
+* [BL Heli manual (see Input Signal section)](https://github.com/bitdump/BLHeli/blob/master/BLHeli_32%20ARM/BLHeli_32%20manual%20ARM%20Rev32.x.pdf)
