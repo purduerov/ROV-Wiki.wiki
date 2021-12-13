@@ -58,7 +58,18 @@ The team briefly pursed using a Nano Pi Neo Core to stream several USB borescope
 was damaged. Eventually, a second raspberry pi was adding to the power box to stream 4 Teslong USB
 borescope cameras. The cameras proved mostly reliable and the USB signal was fine. With all four
 streaming full 1080p streams, bandwidth limitations of the Pi and Tether ethernet cable were
-encountered resulting in some streams dropping. 
+encountered resulting in some streams dropping.
+
+The stack was also characterized by overfully fearful expectations of current that lead to
+overdesigning the system. Theroetically, the tether was limited by a 30A fuse, the bricks could
+output 50A each (de-rated to 90A when together in parallel), the ESCs could consume 45A, the
+Raspberry Pi could draw 3A, and the Nano Pis could draw 2A. Late in the spring, things were
+measured with a multimeter, power supply, or the upgraded ~~death~~ life box. The actual currents
+were ~10 A burst and 7-8A sustained on the tether when moving with maximum thrust (figures to ~40A
+burst and 30A sustained on 12V) and 1.1A for the Raspberry Pi (with proper ffmpeg streaming). When
+running more intense transcoding on ffserver, the current draw increase 0.15-0.2 A. The borescopes
+that were ultimately used consumed 0.1-0.2 A of current (5V). This resulted in an overspec'ed 12V
+wires and 5V buck converter, among other things.
 
 ## Tech Report
 ROV Triton’s electronics iterated upon the electronics designed for the 2020 competition, but with
