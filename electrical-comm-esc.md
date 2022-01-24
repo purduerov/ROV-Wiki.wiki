@@ -21,7 +21,9 @@ and simplest to cover is "PWM". Unlike normal PWM fed to an LED or your choice o
 duty cycle and frequency matter most, the "PWM" for ESC control is based on the pulse length of the on time
 of the signal. The period between different signals, which in turn affects the duty cycle and frequency, does
 **not** affect the speed of the motor/ESC. Pulses range between 1000 us and 2000 us. The maximum duty cycle
-allowed is 10%, so this limits the maximum frequency to 50 Hz, which is fine for receiving input from a human
+ranges from 40 Hz to 500 Hz based on the ESC, so look at the manual/documentation for your ESC and firmware
+(if it exists at all because some of this stuff is really undocumented). Frequencies (especially on the lower
+end toward 40 Hz) were fine for controlling drones and the like when the inputs were coming from a human
 pilot. As PID loops in flight controllers (FCs) became more common, other control methods started popping up.
 OneShot and MultiShot are variants that basically divide everything by a factor, like 8, 24, etc. For example:
 in Oneshot125 pulses range from 125 us to 250 us. OneShot also dictates that values (pulses) are only sent when there is a
@@ -43,7 +45,8 @@ For more information on the timings and pulse lengths, I recommend reading the t
 
 
 **NOTE:** For DShot, some guides will recommend removing the filtering cap. I have no idea how necessary that is on
-our ESCs, but it'd be good to check on a scope.
+our ESCs, but it'd be good to check on a scope. They are newer with good firmware support for DShot,
+so I wouldn't be suprised if the designers thought to not put a cap there.
 
 **NOTE:** A lot of references talk about needing an STM32F1 or STM32F3 or greater. This is talking
 about the micro _on_ the ESC itself. The micro _sending_ dshot to the ESC can be something less
