@@ -14,23 +14,29 @@ into "Analog" and Digital.
 * Digital
     * D Shot 150, 300, 600, 1200
 
+## "PWM"
 The "Analog" methods are not analog in the traditional sense of a value ranging between 0 and V<sub>CC</sub>;
 they are PWM and the length of the high pulse is measured to determine the value. This is all based on
 old servo motor control that many controllers could easily output in the early days of ESCs. The first
 and simplest to cover is "PWM". Unlike normal PWM fed to an LED or your choice of component in which the
 duty cycle and frequency matter most, the "PWM" for ESC control is based on the pulse length of the on time
 of the signal. The period between different signals, which in turn affects the duty cycle and frequency, does
-**not** affect the speed of the motor/ESC. Pulses range between 1000 us and 2000 us. The maximum duty cycle
+**not** affect the speed of the motor/ESC. Pulses range between 1000 us and 2000 us, though some ESCs will
+use 1100 to 1900 us or other ranges. The maximum duty cycle
 ranges from 40 Hz to 500 Hz based on the ESC, so look at the manual/documentation for your ESC and firmware
 (if it exists at all because some of this stuff is really undocumented). Frequencies (especially on the lower
 end toward 40 Hz) were fine for controlling drones and the like when the inputs were coming from a human
-pilot. As PID loops in flight controllers (FCs) became more common, other control methods started popping up.
+pilot.
+
+## OneShot, MultiShot
+As PID loops in flight controllers (FCs) became more common, other control methods started popping up.
 OneShot and MultiShot are variants that basically divide everything by a factor, like 8, 24, etc. For example:
 in Oneshot125 pulses range from 125 us to 250 us. OneShot also dictates that values (pulses) are only sent when there is a
 new value to use from the PID loop. This is done so that a pulse doesn't start getting sent, only to have the
 PID loop calculate a new value just after the start of transmission. Oneshot42 has 42-84 us pulses. Multishot has
 5-25 us pulse lengths.
 
+## DShot
 The D in D Shot stands for digital. In comparision to analog methods that are sensitive to timing mismatches and
 electrical noise that could affect the pulse, digital methods are most robust. A D Shot packet has 16 bits.
 The first 11 bits are the throttle value (note 2<sup>11</sup>=2048 possible values), then there is 1 bit
@@ -51,6 +57,19 @@ so I wouldn't be suprised if the designers thought to not put a cap there.
 **NOTE:** A lot of references talk about needing an STM32F1 or STM32F3 or greater. This is talking
 about the micro _on_ the ESC itself. The micro _sending_ dshot to the ESC can be something less
 powerful, namely an STM32F0 like we use.
+
+## Application to ROV
+From the ROV _Maelstrom_ (X8) through ROV X12, Afro ESCs were used with SimonK firmware.
+When the ESCs were discontinued, the Scott found near Lumenier 4 in 1 ESCs (45A model if
+you're looking them up) with BLHeli firmware for ROV _Triton_ (X13). By default, the
+BLHeli PWM range is 1 to 2 ms. The firmware starts in unidirectional mode (as most
+quadcopters only want to the go up), but this must be reflashed to bidirectional mode.
+To get an idea of pulse length to speed (and other parameters), see
+[Blue Robotics' T200 Technical Details page](https://bluerobotics.com/store/thrusters/t100-t200-thrusters/t200-thruster-r2-rp/).
+**NOTE**: their ESCs us 1.1 to 1.9 ms, unlike BLHeli's default settings. Blue Robotics'
+Basic ESC page also includes an arduino sketch to get an ESC and thruster up and running.
+As shown on Blue Robotics' graphs, 1.5 ms corresponds to neutral/stopped, 1 ms corresponds
+to full reverse, and 2 ms corresponds to full forward. 
 
 **References**
 * [Josh Bardwell's video on analog control methods](https://www.youtube.com/watch?v=X-1YMl6aO1g)
