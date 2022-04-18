@@ -1,5 +1,8 @@
 Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **ROV family lineage**, with links to most relevant pages.
 
+## X14: _ROV Sub-Optimal_
+
+
 ## X12/13: _ROV Triton_
 **2019-2021, Captain Grant Geyer**
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X12_Triton/ROV%20X12_0005.png)
