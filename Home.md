@@ -1,6 +1,19 @@
 Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **ROV family lineage**, with links to most relevant pages.
 
 ## X14: _ROV Sub-Optimal_
+**2021-2022, Captain **
+
+[Tech Report]() |
+[Poster]()
+[Spec Sheet]() |
+[Qualifying Video]() |
+[Season Pictures]()  
+
+More info coming soon
+
+### Mechanical
+### Electrical 
+### Software 
 
 
 ## X12/13: _ROV Triton_
