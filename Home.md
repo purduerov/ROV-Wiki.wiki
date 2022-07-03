@@ -2,6 +2,7 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 
 ## X14: _ROV Sub-Optimal_
 **2021-2022, Captain Katherine Sandys, Interm Captain Jonathan Heidegger**
+![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X14_Sub-Optimal/ROV%20Render.JPG)
 
 [Tech Report](https://drive.google.com/file/d/1rrCPJ-eiVlC4IOsMZHB2zvYdL98no9yx/view?usp=sharing) |
 [Poster](https://drive.google.com/file/d/1vKv1vM83zpYTrGVAIN74cZ_L7suJrpoN/view?usp=sharing)
@@ -10,9 +11,9 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 [Season Pictures]()  
 
 ### Mechanical ([GrabCAD]())
-- Enclosures:  The Box  | Solenoid Enclosure
-- Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Magnet |  Mort |  Vertical Profiling Float
-- [Frame]() | Foam | Customized Thrusters
+- Enclosures:  [The Box](X14-Box)  | Solenoid Enclosure
+- Tools:  [Primary and Auxiliary Manipulators (PM/AM)](X14-Primary-Manipulator)  |  [Magnet](X14-Magnet-Tool) |  [Mort](X14-Mort-Tool) |  Vertical Profiling Float
+- Frame | Foam | [Scaffolding](X14-Box-Scaffolding) | [Thruster Layout](X14-Thruster-Layout)
 ### Electrical ([X14 Git](https://github.com/purduerov/X14-Super))
 - ["X14" Stack](X14-Electronics-Stack): [Bricks Boards](X14-Power-Bricks) | [Power Distribution](X43-Distribution) | [Power Conversion](X14-Conversion) | [Backplane](X14-Backplane) | [Quad ESC Controller](X14-Quad-ESC-Controller) | [Quad ESC Adapter](X14-Quad-ESC-Adapter) | [Pi Shield](X14-Pi-Shield)
 ### Software ([X14 Git](https://github.com/purduerov/X14-Core))
