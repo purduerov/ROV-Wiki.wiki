@@ -12,7 +12,9 @@ IMAGE OF PART, potentially including its place on the relevant ROV
 
 ### What purpose does your design serve?
 
-### What priorities did you have in your design? What design considerations did you have? What methodologies did you follow? 
+### What priorities did you have in your design? What design considerations did you have? 
+
+### What methodologies did you follow? 
 
 ### What does your design connect to (mounting)?
 
