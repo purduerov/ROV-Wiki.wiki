@@ -1,19 +1,23 @@
 Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **ROV family lineage**, with links to most relevant pages.
 
 ## X14: _ROV Sub-Optimal_
-**2021-2022, Captain **
+**2021-2022, Captain Katherine Sandys, Interm Captain Jonathan Heidegger**
 
-[Tech Report]() |
-[Poster]()
-[Spec Sheet]() |
-[Qualifying Video]() |
+[Tech Report](https://drive.google.com/file/d/1rrCPJ-eiVlC4IOsMZHB2zvYdL98no9yx/view?usp=sharing) |
+[Poster](https://drive.google.com/file/d/1vKv1vM83zpYTrGVAIN74cZ_L7suJrpoN/view?usp=sharing)
+[Spec Sheet](https://drive.google.com/file/d/1UXI3uD70Qh7ESciuMnhtCZhoXsLqadMB/view?usp=sharing) |
+[Qualifying Video](https://www.youtube.com/watch?v=kKkCN0qJKkw) |
 [Season Pictures]()  
 
-More info coming soon
-
-### Mechanical
-### Electrical 
-### Software 
+### Mechanical ([GrabCAD]())
+- Enclosures:  The Box  | Solenoid Enclosure
+- Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Magnet |  Mort |  Vertical Profiling Float
+- [Frame]() | Foam | Customized Thrusters
+### Electrical ([X14 Git](https://github.com/purduerov/X14-Super)
+- ["X14" Stack](X14-Electronics-Stack): [Bricks Boards](X14-Power-Bricks) | [Power Distribution](X43-Distribution) | [Power Conversion](X14-Conversion) | [Backplane](X14-Backplane) | [Quad ESC Controller](X14-Quad-ESC-Controller) | [Quad ESC Adapter](X14-Quad-ESC-Adapter) | [Pi Shield](X14-Pi-Shield)
+### Software ([X14 Git](https://github.com/purduerov/X14-Core)
+- ROS
+- Front End
 
 
 ## X12/13: _ROV Triton_
