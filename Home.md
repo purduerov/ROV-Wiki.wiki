@@ -5,7 +5,7 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 ![](https://github.com/purduerov/ROV-Wiki/blob/master/Media%20Gallery/X14_Sub-Optimal/ROV%20Render.JPG)
 
 [Tech Report](https://drive.google.com/file/d/1rrCPJ-eiVlC4IOsMZHB2zvYdL98no9yx/view?usp=sharing) |
-[Poster](https://drive.google.com/file/d/1vKv1vM83zpYTrGVAIN74cZ_L7suJrpoN/view?usp=sharing)
+[Poster](https://drive.google.com/file/d/1vKv1vM83zpYTrGVAIN74cZ_L7suJrpoN/view?usp=sharing) |
 [Spec Sheet](https://drive.google.com/file/d/1UXI3uD70Qh7ESciuMnhtCZhoXsLqadMB/view?usp=sharing) |
 [Qualifying Video](https://www.youtube.com/watch?v=kKkCN0qJKkw) |
 [Season Pictures]()  
