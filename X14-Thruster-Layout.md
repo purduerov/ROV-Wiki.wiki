@@ -6,7 +6,6 @@
 | Vehicle  | X14 ROV _Sub-Optimal_ |
 | Contributors | Peter, Jon |
 
-[SID Link]()  
 [REPO Link]()
 
 #### Tech Report ParagraphThe layout of the thrusters is a critical design decision that drives vehicle architecture and defines maneuverability, the primary function of the ROV. 
