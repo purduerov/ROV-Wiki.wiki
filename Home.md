@@ -12,7 +12,7 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 
 ### Mechanical ([GrabCAD]())
 - Enclosures:  [The Box](X14-Box)  | Solenoid Enclosure
-- Tools:  [Primary and Auxiliary Manipulators (PM/AM)](X14-Primary-Manipulator)  |  [Magnet](X14-Magnet-Tool) |  [Mort](X14-Mort-Tool) |  Vertical Profiling Float
+- Tools:  [Primary and Auxiliary Manipulators (PM/AM)](X14-Primary-Manipulator)  |  [Magnet](X14-Magnet-Tool) |  [Mort](X14-Mort-Tool) |  [Vertical Profiling Float](X14-Vertical-Profiling-Float)
 - Frame | Foam | [Scaffolding](X14-Box-Scaffolding) | [Thruster Layout](X14-Thruster-Layout)
 ### Electrical ([X14 Git](https://github.com/purduerov/X14-Super))
 - ["X14" Stack](X14-Electronics-Stack): [Bricks Boards](X14-Power-Bricks) | [Power Distribution](X43-Distribution) | [Power Conversion](X14-Conversion) | [Backplane](X14-Backplane) | [Quad ESC Controller](X14-Quad-ESC-Controller) | [Quad ESC Adapter](X14-Quad-ESC-Adapter) | [Pi Shield](X14-Pi-Shield)
