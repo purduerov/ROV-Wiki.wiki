@@ -1,12 +1,10 @@
-# Board Name
-
-IMAGE OF PCB, potentially including its place on the relevant ROV
+# X14 Backplane
 
 |  |  PCB Summary |
 | ------------- | ------------- |
-| Vehicle  | {X14, ROV **Sub-Optimal**} |
-| Contributors | {Brandon Pham} |
-| Predecessors | {X13-Bricks} |
+| Vehicle  | {X14, ROV _Sub-Optimal_} |
+| Contributors | Brandon Pham |
+| Predecessors | X13-Backplane |
 | Success?  | {} |
 
 [Architecture Link](X_-Electronics-Stack)  
