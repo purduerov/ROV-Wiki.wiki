@@ -1,5 +1,3 @@
-IMAGE OF PCB, potentially including its place on the relevant ROV
-
 |  |  PCB Summary |
 | ------------- | ------------- |
 | Vehicle  | X13, ROV _Triton_ |
