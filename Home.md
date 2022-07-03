@@ -13,9 +13,9 @@ Welcome to the Purdue IEEE ROV team's internal wiki archive. This page is the **
 - Enclosures:  The Box  | Solenoid Enclosure
 - Tools:  Primary and Auxiliary Manipulators (PM/AM)  |  Magnet |  Mort |  Vertical Profiling Float
 - [Frame]() | Foam | Customized Thrusters
-### Electrical ([X14 Git](https://github.com/purduerov/X14-Super)
+### Electrical ([X14 Git](https://github.com/purduerov/X14-Super))
 - ["X14" Stack](X14-Electronics-Stack): [Bricks Boards](X14-Power-Bricks) | [Power Distribution](X43-Distribution) | [Power Conversion](X14-Conversion) | [Backplane](X14-Backplane) | [Quad ESC Controller](X14-Quad-ESC-Controller) | [Quad ESC Adapter](X14-Quad-ESC-Adapter) | [Pi Shield](X14-Pi-Shield)
-### Software ([X14 Git](https://github.com/purduerov/X14-Core)
+### Software ([X14 Git](https://github.com/purduerov/X14-Core))
 - ROS
 - Front End
 
