@@ -8,7 +8,8 @@
 
 [REPO Link]()
 
-#### Tech Report ParagraphThe layout of the thrusters is a critical design decision that drives vehicle architecture and defines maneuverability, the primary function of the ROV. 
+#### Tech Report Paragraph
+The layout of the thrusters is a critical design decision that drives vehicle architecture and defines maneuverability, the primary function of the ROV. 
 
 Common industrial ROVs fall into two broad categories. First, there are massive vehicles equipped for underwater maintenance using complex multi-jointed robot arms. The second type of ROV is typically a small agile vehicle, primarily using sensors. 
 Typically, our team has built robots more reminiscent of the first type of ROVs. These can be broken down into the basic concepts about stability. 
