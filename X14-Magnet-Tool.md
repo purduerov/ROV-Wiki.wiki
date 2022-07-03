@@ -1,6 +1,4 @@
-# Item Name
-
-IMAGE OF PART, potentially including its place on the relevant ROV
+# Magnet Tool
 
 |  |  PART Summary |
 | ------------- | ------------- |
