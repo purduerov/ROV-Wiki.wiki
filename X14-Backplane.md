@@ -12,8 +12,10 @@
 [REPO Link](https://github.com/purduerov/X14-Power-Bricks)
 
 #### What purpose does this board serve?
+The purpose of the backplane is to Routes signals to everything on the vehicle
 
 #### To what boards (or enclosures etc) does it connect?
+The backplane connects to the pi shield, power distribution, ESC controller, and ESC boards
 
 #### What priorities did you have in your design? What design considerations did you have? What methodologies did you follow? (routing a differential pair, keeping something separate for isolation, etc)
 
@@ -24,6 +26,8 @@
 #### What reference materials did you use for circuits? (Provide links to these)
 
 #### What is the throughput of your board (power, data/speeds, etc)?
+Output: 3x 12V (50A), 5V GND to pi shield, 3.3 V (1A) to ESCs
+Input: 12V (100A) GND, 5V (3A), 3.3V (1A) from Power Distribution
 
 #### Why did you pick certain components for your board? (If you don't know the answer/were told, now is a great time to ask)
 
